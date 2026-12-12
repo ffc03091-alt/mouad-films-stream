@@ -447,9 +447,8 @@ function loadSeasons(it) {
   return it.__seasonsLoading;
 }
 
-document.addEventListener('DOMContentLoaded', function () {
-  initShield();
-  STATE.item = findItem();
+/* Monte la page pour le titre demande. */
+function boot() {
   if (!STATE.item) {
     renderInfo();
     renderSide();
@@ -475,4 +474,20 @@ document.addEventListener('DOMContentLoaded', function () {
     return;
   }
   play();
+}
+
+document.addEventListener('DOMContentLoaded', function () {
+  initShield();
+  STATE.item = findItem();
+  /* Le catalogue arrive par tranches : le titre demande peut ne pas encore
+     etre charge. On laisse le chargement se finir puis on monte la page. */
+  if (!STATE.item && typeof MF_LOAD_CATALOGUE === 'function') {
+    boot();
+    MF_LOAD_CATALOGUE().then(function () {
+      STATE.item = findItem();
+      if (STATE.item) boot();
+    });
+    return;
+  }
+  boot();
 });

@@ -396,5 +396,19 @@ document.addEventListener('DOMContentLoaded', function () {
   initSearch();
   initHeroList();
   document.addEventListener('mf:list', function () { renderList(); paintHeroList(); });
+
+  /* Le catalogue arrive par tranches de 1500 titres : on rafraichit les listes
+     a chaque nouvelle partie pour que les rails et le compteur restent justes. */
+  if (typeof MF_LOAD_CATALOGUE === 'function') {
+    let ticks = 0;
+    MF_LOAD_CATALOGUE(function () {
+      ticks++;
+      if (!document.querySelector('#flamGrid')) return;
+      renderRails();
+      renderCatalogue(false);
+      const cc = $('#catCount');
+      if (cc) cc.textContent = CATALOGUE.length + ' titres';
+    });
+  }
 });
 
