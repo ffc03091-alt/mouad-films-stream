@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[134297]=[{"season":1,"episodes":[{"n":1,"name":"La petite sirène","runtime":2,"air":"2021-11-12"},{"n":2,"name":"Vaiana","runtime":2,"air":"2021-11-12"},{"n":3,"name":"Le Roi lion","runtime":2,"air":"2021-11-12"},{"n":4,"name":"Aladdin","runtime":2,"air":"2021-11-12"},{"n":5,"name":"Raiponce","runtime":2,"air":"2021-11-12"}]}];

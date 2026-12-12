@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[232811]=[{"season":1,"episodes":[{"n":1,"name":"Les messagers","runtime":54,"air":"2023-09-27"},{"n":2,"name":"Y croire","runtime":51,"air":"2023-09-27"},{"n":3,"name":"Le triangle de Broad Haven","runtime":53,"air":"2023-09-27"},{"n":4,"name":"Lumières dans le ciel de Fukushima","runtime":47,"air":"2023-09-27"}]}];

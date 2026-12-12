@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[198200]=[{"season":1,"episodes":[{"n":1,"name":"L'accident","runtime":44,"air":"2022-05-04"},{"n":2,"name":"Les femmes et les enfants d'abord","runtime":44,"air":"2022-05-04"},{"n":3,"name":"Le lanceur d'alerte","runtime":49,"air":"2022-05-04"},{"n":4,"name":"Les retombées","runtime":42,"air":"2022-05-04"}]}];

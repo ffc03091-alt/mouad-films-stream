@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[6971]=[{"season":1,"episodes":[{"n":1,"name":"Le jour du soleil noir","runtime":86,"air":"2008-10-06"},{"n":2,"name":"Toutes les larmes de l'enfer","runtime":86,"air":"2008-10-13"}]}];

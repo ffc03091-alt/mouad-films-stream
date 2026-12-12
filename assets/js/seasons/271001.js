@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[271001]=[{"season":1,"episodes":[{"n":1,"name":"Les moutons noirs","runtime":81,"air":"2024-12-04"},{"n":2,"name":"Paradistopie","runtime":78,"air":"2024-12-04"},{"n":3,"name":"Un bouddha high-tech","runtime":66,"air":"2024-12-04"},{"n":4,"name":"Les filles pieuvres","runtime":69,"air":"2024-12-04"}]}];

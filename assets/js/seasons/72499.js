@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[72499]=[{"season":1,"episodes":[{"n":1,"name":"La danse magique","runtime":22,"air":"2017-06-24"},{"n":2,"name":"Le film magique","runtime":22,"air":"2017-07-01"},{"n":3,"name":"Le miroir magique","runtime":22,"air":"2017-07-08"}]}];

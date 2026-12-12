@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[195382]=[{"season":1,"episodes":[{"n":1,"name":"Illusion d'optique","runtime":26,"air":"2022-10-02"},{"n":2,"name":"Boutons incompatibles","runtime":25,"air":"2022-10-09"},{"n":3,"name":"La roue boucle la boucle","runtime":26,"air":"2022-10-16"},{"n":4,"name":"La fin de la ligne","runtime":26,"air":"2022-10-23"}]}];

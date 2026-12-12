@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[282405]=[{"season":1,"episodes":[{"n":1,"name":"Le sang","runtime":70,"air":"2025-01-29"},{"n":2,"name":"Les recherches","runtime":66,"air":"2025-01-29"},{"n":3,"name":"Le cirque","runtime":73,"air":"2025-01-29"},{"n":4,"name":"Le verdict","runtime":92,"air":"2025-01-29"}]}];

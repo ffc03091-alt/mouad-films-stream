@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[153588]=[{"season":1,"episodes":[{"n":1,"name":"Meurtre sur la 42e Rue","runtime":48,"air":"2021-12-29"},{"n":2,"name":"Le terrain de chasse parfait","runtime":48,"air":"2021-12-29"},{"n":3,"name":"La fin d'une époque","runtime":51,"air":"2021-12-29"}]}];

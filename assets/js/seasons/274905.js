@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[274905]=[{"season":1,"episodes":[{"n":1,"name":"Où est Anabel ?","runtime":51,"air":"2024-11-22"},{"n":2,"name":"Preuve de vie","runtime":45,"air":"2024-11-22"},{"n":3,"name":"Message empoisonné","runtime":59,"air":"2024-11-22"}]}];

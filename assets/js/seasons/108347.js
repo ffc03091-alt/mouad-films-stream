@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[108347]=[{"season":1,"episodes":[{"n":1,"name":"30 ans","runtime":38,"air":"2020-06-28"},{"n":2,"name":"Être libre","runtime":36,"air":"2020-07-05"},{"n":3,"name":"Nouveau mobile","runtime":30,"air":"2020-07-12"}]}];

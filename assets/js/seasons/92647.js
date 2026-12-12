@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[92647]=[{"season":1,"episodes":[{"n":1,"name":"Ne me quitte pas","runtime":49,"air":"2019-08-29"},{"n":2,"name":"Reviens","runtime":48,"air":"2019-08-29"},{"n":3,"name":"Ti Amo","runtime":49,"air":"2019-08-29"},{"n":4,"name":"Hymne à l'amour","runtime":48,"air":"2019-08-29"}]}];

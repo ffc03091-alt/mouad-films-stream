@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[72710]=[{"season":1,"episodes":[{"n":1,"name":"Frères d’armes","runtime":87,"air":"2023-09-22"},{"n":2,"name":"Loyauté au Maître","runtime":80,"air":"2023-09-29"},{"n":3,"name":"Théâtre de la souffrance","runtime":98,"air":"2023-10-06"}]}];

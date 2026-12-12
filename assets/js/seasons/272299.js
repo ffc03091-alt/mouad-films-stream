@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[272299]=[{"season":1,"episodes":[{"n":1,"name":"On l'appelait M. Allen","runtime":49,"air":"2024-10-23"},{"n":2,"name":"C'était vous, le Zodiaque ?","runtime":45,"air":"2024-10-23"},{"n":3,"name":"La boîte aux secrets","runtime":42,"air":"2024-10-23"}]}];

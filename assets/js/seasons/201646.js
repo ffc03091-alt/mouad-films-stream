@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[201646]=[{"season":1,"episodes":[{"n":1,"name":"Millie","runtime":48,"air":"2024-11-25"},{"n":2,"name":"Hibiscus","runtime":44,"air":"2024-12-02"},{"n":3,"name":"Holborn","runtime":44,"air":"2024-12-09"},{"n":4,"name":"Janet","runtime":43,"air":"2024-12-16"},{"n":5,"name":"Curtis","runtime":63,"air":"2024-12-23"}]}];

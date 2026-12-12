@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[283396]=[{"season":1,"episodes":[{"n":1,"name":"No tengo dinero","runtime":67,"air":"2025-10-30"},{"n":2,"name":"Debo hacerlo","runtime":64,"air":"2025-10-30"},{"n":3,"name":"Pero qué necesidad","runtime":61,"air":"2025-10-30"},{"n":4,"name":"Amor eterno","runtime":51,"air":"2025-10-30"}]}];

@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[120932]=[{"season":1,"episodes":[{"n":1,"name":"L'aventure d'une vie","runtime":43,"air":"2021-03-15"},{"n":2,"name":"La débâcle de la DeLorean","runtime":43,"air":"2021-03-15"},{"n":3,"name":"L'horloge tourne","runtime":43,"air":"2021-03-15"},{"n":4,"name":"Eurêka !","runtime":43,"air":"2021-03-15"}]}];

@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[158764]=[{"season":1,"episodes":[{"n":1,"name":"Nos corps","runtime":55,"air":"2022-03-22"},{"n":2,"name":"Nos têtes","runtime":48,"air":"2022-03-22"},{"n":3,"name":"Nos relations","runtime":49,"air":"2022-03-22"}]}];

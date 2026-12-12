@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[258154]=[{"season":1,"episodes":[{"n":1,"name":"Les 26 ballons","runtime":55,"air":"2024-09-12"},{"n":2,"name":"Nul n'est prophète en son pays","runtime":57,"air":"2024-09-12"},{"n":3,"name":"Du charbon à l'or","runtime":55,"air":"2024-09-12"}]}];

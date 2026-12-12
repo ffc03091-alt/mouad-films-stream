@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[60741]=[{"season":1,"episodes":[{"n":1,"name":"Voyage vers l'inconnu / Le Globus","runtime":88,"air":"2014-12-15"},{"n":2,"name":"No future / Prémonition","runtime":88,"air":"2014-12-16"},{"n":3,"name":"Ostara / L'enfant des étoiles","runtime":88,"air":"2014-12-17"}]}];

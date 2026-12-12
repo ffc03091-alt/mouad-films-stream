@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[254930]=[{"season":1,"episodes":[{"n":1,"name":"Mon nom dans l'histoire","runtime":55,"air":"2024-07-17"},{"n":2,"name":"Le roseau plie...","runtime":49,"air":"2024-07-17"},{"n":3,"name":"Défier les pronostics","runtime":46,"air":"2024-10-25"},{"n":4,"name":"Être à la hauteur","runtime":45,"air":"2024-10-25"}]}];

@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[153519]=[{"season":1,"episodes":[{"n":1,"name":"Une magnifique promesse brésilienne","runtime":51,"air":"2022-01-25"},{"n":2,"name":"Le comeback","runtime":51,"air":"2022-01-25"},{"n":3,"name":"Ça, c'est Paris !","runtime":51,"air":"2022-01-25"}]}];

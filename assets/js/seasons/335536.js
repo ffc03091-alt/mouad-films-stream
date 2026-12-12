@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[335536]=[{"season":1,"episodes":[{"n":1,"name":"La puissance","runtime":64,"air":"2026-10-13"},{"n":2,"name":"La cupidité","runtime":60,"air":"2026-10-13"},{"n":3,"name":"La confiance","runtime":66,"air":"2026-10-13"},{"n":4,"name":"L'homme","runtime":73,"air":"2026-10-13"}]}];

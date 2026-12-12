@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[99127]=[{"season":1,"episodes":[{"n":1,"name":"L’Expo secrète","runtime":22,"air":"2018-11-29"},{"n":2,"name":"L’Attraction secrète","runtime":22,"air":"2018-11-29"}]}];

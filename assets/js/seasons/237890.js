@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[237890]=[{"season":1,"episodes":[{"n":1,"name":"La dernière Coupe","runtime":45,"air":"2024-02-20"},{"n":2,"name":"Rêver à nouveau","runtime":45,"air":"2024-02-20"},{"n":3,"name":"Le poids d'une nation","runtime":49,"air":"2024-02-20"},{"n":4,"name":"Rédemption","runtime":44,"air":"2024-02-20"}]}];

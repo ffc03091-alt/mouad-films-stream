@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[155094]=[{"season":1,"episodes":[{"n":1,"name":"acte i : VISION","runtime":89,"air":"2022-02-16"},{"n":2,"name":"acte ii : DÉTERMINATION","runtime":93,"air":"2022-02-23"},{"n":3,"name":"acte iii : RÉVÉLATION","runtime":97,"air":"2022-03-02"}]}];

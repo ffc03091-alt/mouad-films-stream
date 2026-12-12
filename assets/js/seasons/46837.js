@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[46837]=[{"season":1,"episodes":[{"n":1,"name":"Stranded","runtime":44,"air":"2013-03-14"},{"n":2,"name":"Give Me Shelter","runtime":44,"air":"2013-03-21"},{"n":3,"name":"Swimming with Sharks","runtime":44,"air":"2013-03-28"},{"n":4,"name":"Épisode 4","air":"2013-09-06"}]}];

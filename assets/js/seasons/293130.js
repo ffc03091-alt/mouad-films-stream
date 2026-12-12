@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[293130]=[{"season":1,"episodes":[{"n":1,"name":"Le Crime","runtime":47,"air":"2025-06-19"},{"n":2,"name":"L'Accusation","runtime":48,"air":"2025-06-19"},{"n":3,"name":"Le Procès","runtime":59,"air":"2025-06-19"}]}];

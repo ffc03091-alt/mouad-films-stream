@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[208720]=[{"season":1,"episodes":[{"n":1,"name":"Les 144 000","runtime":50,"air":"2022-09-14"},{"n":2,"name":"Esprits maléfiques","runtime":51,"air":"2022-09-14"},{"n":3,"name":"Ce qu'une mère sait","runtime":40,"air":"2022-09-14"}]}];

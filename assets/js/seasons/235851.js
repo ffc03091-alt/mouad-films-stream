@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[235851]=[{"season":1,"episodes":[{"n":1,"name":"Les événements","runtime":62,"air":"2023-10-27"},{"n":2,"name":"Forces inconnues","runtime":61,"air":"2023-10-27"},{"n":3,"name":"Cette chose","runtime":55,"air":"2023-10-27"},{"n":4,"name":"Enchevêtrement","runtime":53,"air":"2023-10-27"}]}];

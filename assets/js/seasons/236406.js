@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[236406]=[{"season":1,"episodes":[{"n":1,"name":"La poudre aux yeux","runtime":59,"air":"2023-11-08"},{"n":2,"name":"N'y voyant que du feu…","runtime":58,"air":"2023-11-08"},{"n":3,"name":"Retour de flamme","runtime":59,"air":"2023-11-08"}]}];

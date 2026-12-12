@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[259622]=[{"season":1,"episodes":[{"n":1,"name":"Tout le bleu du ciel - Partie 1","runtime":50,"air":"2025-01-27"},{"n":2,"name":"Tout le bleu du ciel - Partie 2","runtime":48,"air":"2025-01-27"}]}];

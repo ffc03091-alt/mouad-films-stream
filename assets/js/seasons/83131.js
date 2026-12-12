@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[83131]=[{"season":1,"episodes":[{"n":1,"name":"Chambre 1402","runtime":43,"air":"2017-10-16"},{"n":2,"name":"La fille dans le réservoir","runtime":43,"air":"2017-10-23"},{"n":3,"name":"Entrelacés","runtime":43,"air":"2017-10-30"}]}];

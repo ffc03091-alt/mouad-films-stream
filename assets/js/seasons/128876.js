@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[128876]=[{"season":1,"episodes":[{"n":1,"name":"Première partie : Jours 1-7","runtime":157,"air":"2021-11-25"},{"n":2,"name":"Deuxième Partie : Jours 8-16","runtime":173,"air":"2021-11-26"},{"n":3,"name":"Troisième Partie : Jours 17-22","runtime":138,"air":"2021-11-27"}]}];

@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[287231]=[{"season":1,"episodes":[{"n":1,"name":"Rossignol","runtime":45,"air":"2026-02-01"},{"n":2,"name":"Obssession","runtime":44,"air":"2026-02-08"},{"n":3,"name":"Le veau gras","runtime":45,"air":"2026-02-15"},{"n":4,"name":"Cours, Alice, cours !","runtime":41,"air":"2026-02-22"}]}];

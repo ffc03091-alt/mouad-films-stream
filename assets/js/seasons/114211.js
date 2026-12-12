@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[114211]=[{"season":1,"episodes":[{"n":1,"name":"Il vaut mieux y réfléchir à deux fois avant de déballer ce genre de tissu !","runtime":24,"air":"2021-01-15"},{"n":2,"name":"Il ne faut jamais prendre de décision importante au dernier moment !","runtime":24,"air":"2021-01-20"}]}];

@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[63296]=[{"season":1,"episodes":[{"n":1,"name":"Le Débarquement","runtime":46,"air":"2014-06-04"},{"n":2,"name":"La Bataille de Normandie","runtime":46,"air":"2014-06-04"}]}];

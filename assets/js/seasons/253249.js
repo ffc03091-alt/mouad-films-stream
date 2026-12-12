@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[253249]=[{"season":1,"episodes":[{"n":1,"name":"La vie est courte. Tentez l'aventure !","runtime":53,"air":"2024-05-15"},{"n":2,"name":"Souriez, vous êtes hackés","runtime":53,"air":"2024-05-15"},{"n":3,"name":"La vérité au fond du puits","runtime":49,"air":"2024-05-15"}]}];

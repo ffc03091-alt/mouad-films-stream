@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[19355]=[{"season":1,"episodes":[{"n":1,"name":"Les loups règnent (Hiver)","runtime":50,"air":"2009-03-15"},{"n":2,"name":"Se nourrir, se reproduir (Été)","runtime":50,"air":"2009-03-22"},{"n":3,"name":"Un sanctuaire pour survivre (Automne)","runtime":50,"air":"2009-03-29"}]}];

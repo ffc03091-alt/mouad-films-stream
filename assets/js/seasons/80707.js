@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[80707]=[{"season":1,"episodes":[{"n":1,"name":"D'un feu sans fumée","runtime":45,"air":"2018-08-24"},{"n":2,"name":"Les cauchemars vous hanteront","runtime":44,"air":"2018-08-24"},{"n":3,"name":"Révèle leur faute, repais-toi de leur chair","runtime":50,"air":"2018-08-24"}]}];

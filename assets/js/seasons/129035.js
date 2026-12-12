@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[129035]=[{"season":1,"episodes":[{"n":1,"name":"L'histoire de Daryl","runtime":62,"air":"2021-07-15"},{"n":2,"name":"L'histoire de Maggie","runtime":41,"air":"2021-07-22"},{"n":3,"name":"L'histoire de Negan","runtime":44,"air":"2021-07-29"},{"n":4,"name":"L'histoire de Carol","runtime":45,"air":"2021-08-05"}]}];

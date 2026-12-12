@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[113566]=[{"season":1,"episodes":[{"n":1,"name":"Bonne chance","runtime":58,"air":"2022-03-17"},{"n":2,"name":"Avent","runtime":57,"air":"2022-03-17"},{"n":3,"name":"Du sang et des os","runtime":50,"air":"2022-03-17"},{"n":4,"name":"Chez nous","runtime":57,"air":"2022-03-17"}]}];

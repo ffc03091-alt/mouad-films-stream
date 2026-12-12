@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[283197]=[{"season":1,"episodes":[{"n":1,"name":"On a acheté un van","runtime":49,"air":"2025-02-17"},{"n":2,"name":"Où est Gabby ?","runtime":40,"air":"2025-02-17"},{"n":3,"name":"À brûler, une fois lue","runtime":41,"air":"2025-02-17"}]}];

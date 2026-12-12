@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[226135]=[{"season":1,"episodes":[{"n":1,"name":"L'athlète","runtime":63,"air":"2023-06-07"},{"n":2,"name":"L'acteur","runtime":61,"air":"2023-06-07"},{"n":3,"name":"L'Américain","runtime":65,"air":"2023-06-07"}]}];

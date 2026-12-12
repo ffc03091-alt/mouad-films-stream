@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[242181]=[{"season":1,"episodes":[{"n":1,"name":"Genèse","runtime":50,"air":"2024-02-07"},{"n":2,"name":"Raël Superstar","runtime":46,"air":"2024-02-07"},{"n":3,"name":"Le rêve américain","runtime":44,"air":"2024-02-07"},{"n":4,"name":"Vers l'infini et au-delà","runtime":43,"air":"2024-02-07"}]}];

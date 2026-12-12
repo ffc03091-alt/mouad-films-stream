@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[61295]=[{"season":1,"episodes":[{"n":1,"name":"Dossier 1 - Red","runtime":21,"air":"2013-10-02"},{"n":2,"name":"Dossier 2 - Osselait","runtime":21,"air":"2013-10-02"},{"n":3,"name":"Dossier 3 - Giovanni","runtime":21,"air":"2013-10-02"},{"n":4,"name":"Dossier 4 - Dracaufeu","runtime":21,"air":"2013-10-02"}]}];

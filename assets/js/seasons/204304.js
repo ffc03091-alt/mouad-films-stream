@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[204304]=[{"season":1,"episodes":[{"n":1,"name":"Chapitre 1 : LSD","runtime":56,"air":"2022-07-12"},{"n":2,"name":"Chapitre 2 : Psilocybine","runtime":54,"air":"2022-07-12"},{"n":3,"name":"Chapitre 3 : MDMA","runtime":52,"air":"2022-07-12"},{"n":4,"name":"Chapitre 4 : Mescaline","runtime":54,"air":"2022-07-12"}]}];

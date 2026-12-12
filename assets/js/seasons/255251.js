@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[255251]=[{"season":1,"episodes":[{"n":1,"name":"La douleur face à l’amour","runtime":62,"air":"2025-12-02"},{"n":2,"name":"Chaque échec est un tremplin","runtime":60,"air":"2025-12-02"},{"n":3,"name":"Official Girl","runtime":56,"air":"2025-12-02"},{"n":4,"name":"La sonnette d'alarme","runtime":68,"air":"2025-12-02"}]}];

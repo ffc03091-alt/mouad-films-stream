@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[119507]=[{"season":1,"episodes":[{"n":1,"name":"La naissance d’un empire","runtime":52,"air":"2022-07-14"},{"n":2,"name":"L’ami de l’ombre","runtime":55,"air":"2022-07-14"},{"n":3,"name":"Anges déchus","runtime":52,"air":"2022-07-14"}]}];

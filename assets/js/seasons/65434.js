@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[65434]=[{"season":1,"episodes":[{"n":1,"name":"Chelsea et le mariage","runtime":74,"air":"2016-01-23"},{"n":2,"name":"Chelsea et la Silicon Valley","runtime":62,"air":"2016-01-23"},{"n":3,"name":"Chelsea et le racisme","runtime":71,"air":"2016-01-23"},{"n":4,"name":"Chelsea et la drogue","runtime":69,"air":"2016-01-23"}]}];

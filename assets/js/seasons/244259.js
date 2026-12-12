@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[244259]=[{"season":1,"episodes":[{"n":1,"name":"Le New Jersey contre tous","runtime":59,"air":"2024-04-26"},{"n":2,"name":"De nulle part à partout","runtime":93,"air":"2024-04-26"},{"n":3,"name":"Frères d'armes","runtime":73,"air":"2024-04-26"},{"n":4,"name":"La Légende","runtime":75,"air":"2024-04-26"}]}];

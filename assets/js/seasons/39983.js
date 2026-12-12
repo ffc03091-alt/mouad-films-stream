@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[39983]=[{"season":1,"episodes":[{"n":1,"name":"Une nation d'ivrognes","runtime":96,"air":"2011-10-02"},{"n":2,"name":"Les «moque-la-loi»","runtime":120,"air":"2011-10-03"},{"n":3,"name":"Le crime s'organise","runtime":107,"air":"2011-10-04"}]}];

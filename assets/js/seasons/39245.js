@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[39245]=[{"season":1,"episodes":[{"n":1,"name":"Le temple du Soleil","runtime":90,"air":"2010-08-25"},{"n":2,"name":"Jack Wilder et la mystérieuse cité d'or","runtime":90,"air":"2010-08-25"}]}];

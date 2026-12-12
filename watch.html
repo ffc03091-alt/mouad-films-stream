@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#080808" />
+  <title>Lecture - Mouad Films</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23E50914'/%3E%3Cpath d='M38 30l30 20-30 20z' fill='%23fff'/%3E%3C/svg%3E" />
+</head>
+<body>
+
+<div class="shell">
+
+  <aside class="sidebar" id="sidebar">
+    <a class="sb-logo" href="index.html">
+      <span class="sb-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+      <span class="sb-word">Mouad<span>Films</span></span>
+    </a>
+    <div class="profile-box" data-goto="settings">
+      <span class="avatar" id="profileAvatar">M</span>
+      <span class="p-info"><b id="profileName">Profil 1</b><span>Membre</span></span>
+    </div>
+    <nav class="sb-group" id="sbNav"></nav>
+    <div class="sb-cta">
+      <a class="btn btn-primary btn-block btn-sm" href="index.html#plans">S'abonner</a>
+      <a class="btn btn-ghost btn-block btn-sm" href="index.html">Retour</a>
+    </div>
+  </aside>
+
+  <div class="main-area">
+    <header class="topbar">
+      <button class="icon-btn tb-burger" id="tbBurger" aria-label="Menu">
+        <svg viewBox="0 0 24 24"><path d="M3 6h18v2H3zM3 11h18v2H3zM3 16h18v2H3z"/></svg>
+      </button>
+      <nav class="tb-tabs" id="tbNav"></nav>
+      <div class="tb-tools">
+        <a class="btn btn-ghost btn-sm" href="index.html">Accueil</a>
+        <button class="icon-btn" data-goto="settings" aria-label="Profil">
+          <span class="avatar" id="tbAvatar" style="width:22px;height:22px;border-radius:7px;font-size:0.66rem">M</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="watch-wrap">
+      <p class="flash-msg" id="flash"></p>
+
+      <div class="watch-grid">
+        <div style="display:grid;gap:22px">
+          <!-- Lecteur -->
+          <div class="player-card">
+            <div class="player-frame" id="playerFrame">
+              <div class="player-poster" id="playerPoster">
+                <img id="posterImg" alt="" />
+                <div class="pp-inner">
+                  <button class="big-play" id="bigPlay" aria-label="Lancer la lecture">
+                    <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                  </button>
+                  <strong id="posterTitle">Pret a regarder</strong>
+                  <small id="posterHint">Choisissez un serveur ci-dessous</small>
+                </div>
+              </div>
+              <iframe id="player" title="Lecteur" allow="autoplay; fullscreen; encrypted-media; picture-in-picture; clipboard-write" allowfullscreen referrerpolicy="origin" loading="lazy" hidden></iframe>
+              <div class="shield" id="shield" hidden role="presentation">
+                <div class="shield-inner">
+                  <span class="shield-icon"><svg viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5l-8-3zm-1 14-4-4 1.4-1.4L11 13.2l4.6-4.6L17 10l-6 6z"/></svg></span>
+                  <strong>Clique pour lancer le lecteur</strong>
+                  <small>Le premier clic protège des fenêtres publicitaires</small>
+                </div>
+              </div>
+              <div class="overlay" id="overlay">
+                <div style="text-align:center">
+                  <div class="spinner" id="spinner"></div>
+                  <p id="overlayText">Chargement du lecteur...</p>
+                </div>
+              </div>
+            </div>
+            <div class="player-bar">
+              <span class="pt-title" id="toolbarTitle">Mouad Films</span>
+              <div class="pt-right">
+                <button class="pt-btn" id="btnList" title="Ajouter a Ma liste"><svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg><span>Ma liste</span></button>
+                <button class="pt-btn" id="btnReload" title="Recharger la source"><svg viewBox="0 0 24 24"><path d="M12 5V2L7 7l5 5V9a4 4 0 1 1 0 8v-3l-5 5 5-5V19a4 4 0 0 0 0-8V5z"/></svg><span>Recharger</span></button>
+                <button class="pt-btn" id="btnPop" title="Ouvrir dans un nouvel onglet"><svg viewBox="0 0 24 24"><path d="M14 3h7v7h-2V6.4l-8.6 8.6-8-8L3.8 5.6 10.4 12.2 14 8.6V3z"/></svg><span>Nouvel onglet</span></button>
+                <button class="pt-btn" id="btnFull" title="Plein ecran"><svg viewBox="0 0 24 24"><path d="M4 4h6v2H6v4H4V4zm16 0h-6v2h4v4h2V4zm-16 16h6v-2H6v-4H4v6zm16 0h-6v-2h4v-4h2v6z"/></svg><span>Plein ecran</span></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="sources" id="sources">
+            <span class="sources-label">Serveur :</span>
+          </div>
+          <p class="src-note" id="srcNote" hidden></p>
+
+          <!-- Fiche -->
+          <div class="title-head">
+            <img id="titlePoster" alt="" />
+            <div>
+              <h1 id="titleName">Titre</h1>
+              <div class="meta-row" id="titleMeta"></div>
+              <p class="title-desc" id="titleDesc"></p>
+            </div>
+          </div>
+
+          <!-- Episodes -->
+          <div id="episodes" hidden>
+            <div class="ep-head">
+              <h2>Episodes</h2>
+              <select class="season-sel" id="seasonSel"></select>
+            </div>
+            <div class="ep-list" id="episodesList"></div>
+            <div class="next-row">
+              <button class="btn btn-ghost btn-sm" id="btnEprev">Episode precedent</button>
+              <button class="btn btn-primary btn-sm" id="btnEnext">Episode suivant</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="side-panel">
+          <h3>Dans le meme esprit</h3>
+          <div class="side-list" id="sideList"></div>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <span id="copy">Mouad Films</span>
+      <a href="index.html">Retour au catalogue</a>
+    </footer>
+  </div>
+</div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/catalogue.js"></script>
+<script src="assets/js/shell.js"></script>
+<script src="assets/js/watch.js"></script>
+</body>
+</html>

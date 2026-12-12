@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[62977]=[{"season":1,"episodes":[{"n":1,"name":"Pouvoir","runtime":83,"air":"2015-07-19"},{"n":2,"name":"Trahison","runtime":84,"air":"2015-07-20"},{"n":3,"name":"Destinée","runtime":87,"air":"2015-07-21"}]}];

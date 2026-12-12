@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[235345]=[{"season":1,"episodes":[{"n":1,"name":"La frappe","runtime":72,"air":"2023-10-04"},{"n":2,"name":"Voir rouge","runtime":67,"air":"2023-10-04"},{"n":3,"name":"Golden Balls","runtime":70,"air":"2023-10-04"},{"n":4,"name":"Qu'est-ce qui fait courir David ?","runtime":77,"air":"2023-10-04"}]}];

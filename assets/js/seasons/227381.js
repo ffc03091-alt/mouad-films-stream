@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[227381]=[{"season":1,"episodes":[{"n":1,"name":"La vérité au banc des accusés","runtime":48,"air":"2023-05-21"},{"n":2,"name":"La déferlante Internet","runtime":48,"air":"2023-05-22"},{"n":3,"name":"Le verdict viral","runtime":50,"air":"2023-05-23"}]}];

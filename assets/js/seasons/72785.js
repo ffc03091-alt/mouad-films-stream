@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[72785]=[{"season":1,"episodes":[{"n":1,"name":"Retour aux sources","runtime":56,"air":"2017-07-11"},{"n":2,"name":"Le temps est compté","runtime":57,"air":"2017-07-18"},{"n":3,"name":"Remise en question","runtime":58,"air":"2017-07-25"},{"n":4,"name":"La mort aux trousses","runtime":57,"air":"2017-08-01"}]}];

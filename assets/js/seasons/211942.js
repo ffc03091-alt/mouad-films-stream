@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[211942]=[{"season":1,"episodes":[{"n":1,"name":"Tornades","runtime":48,"air":"2022-10-27"},{"n":2,"name":"Volcans","runtime":43,"air":"2022-10-27"},{"n":3,"name":"Tremblements de terre","runtime":50,"air":"2022-10-27"},{"n":4,"name":"Ouragans","runtime":44,"air":"2022-10-27"}]}];

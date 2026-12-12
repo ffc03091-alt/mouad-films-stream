@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[238091]=[{"season":1,"episodes":[{"n":1,"name":"Parce qu'il le valait bien","runtime":48,"air":"2023-11-08"},{"n":2,"name":"De l'affaire aux affaires","runtime":52,"air":"2023-11-08"},{"n":3,"name":"Le bal des profiteurs","runtime":49,"air":"2023-11-08"}]}];

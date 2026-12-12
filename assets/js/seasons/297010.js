@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[297010]=[{"season":1,"episodes":[{"n":1,"name":"Le S**tpost","runtime":48,"air":"2025-07-29"},{"n":2,"name":"On est plus forts","runtime":49,"air":"2025-07-29"}]}];

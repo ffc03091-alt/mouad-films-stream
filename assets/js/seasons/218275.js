@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[218275]=[{"season":1,"episodes":[{"n":1,"name":"Le cœur des empereurs","runtime":47,"air":"2025-04-20"},{"n":2,"name":"La survie du plus malin","runtime":43,"air":"2025-04-20"},{"n":3,"name":"Des rebelles qui défendent une cause","runtime":47,"air":"2025-04-20"}]}];

@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[43867]=[{"season":1,"episodes":[{"n":1,"name":"L'étincelle","runtime":59,"air":"2011-10-06"},{"n":2,"name":"L'âge des inventions","runtime":59,"air":"2011-10-13"},{"n":3,"name":"L'âge des révolutions","runtime":59,"air":"2011-10-20"}]}];

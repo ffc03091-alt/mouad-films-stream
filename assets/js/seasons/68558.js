@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[68558]=[{"season":1,"episodes":[{"n":1,"name":"La menace","runtime":55,"air":"2011-10-25"},{"n":2,"name":"Le Führer","runtime":55,"air":"2011-10-25"}]}];

@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[72888]=[{"season":1,"episodes":[{"n":1,"name":"Les enfants","runtime":45,"air":"2017-07-18"},{"n":2,"name":"L'âge adulte","runtime":48,"air":"2017-07-18"}]}];

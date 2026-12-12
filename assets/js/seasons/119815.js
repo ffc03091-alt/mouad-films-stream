@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[119815]=[{"season":1,"episodes":[{"n":1,"name":"En voir de toutes les couleurs","runtime":49,"air":"2021-02-28"},{"n":2,"name":"Couleurs camouflage","runtime":49,"air":"2021-03-07"}]}];

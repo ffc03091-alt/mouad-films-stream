@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[331616]=[{"season":1,"episodes":[{"n":1,"name":"Un mot de votre pasteur","runtime":42,"air":"2026-08-26"},{"n":2,"name":"Une aide","runtime":48,"air":"2026-08-26"},{"n":3,"name":"Ce qui est arrivé à Mica","runtime":44,"air":"2026-08-26"}]}];

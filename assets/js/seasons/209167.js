@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[209167]=[{"season":1,"episodes":[{"n":1,"name":"Comme dans \"Le Silence des agneaux\"","runtime":59,"air":"2022-10-07"},{"n":2,"name":"Séances photos","runtime":62,"air":"2022-10-07"},{"n":3,"name":"Malade ou diabolique ?","runtime":61,"air":"2022-10-07"}]}];

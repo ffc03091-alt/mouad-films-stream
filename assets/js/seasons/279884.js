@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[279884]=[{"season":1,"episodes":[{"n":1,"name":"Comme si demain n'existait pas","runtime":54,"air":"2026-05-29"},{"n":2,"name":"Faiseur de pluie","runtime":54,"air":"2026-05-29"},{"n":3,"name":"Le chasseur et la proie","runtime":60,"air":"2026-05-29"},{"n":4,"name":"En paix","runtime":62,"air":"2026-05-29"}]}];

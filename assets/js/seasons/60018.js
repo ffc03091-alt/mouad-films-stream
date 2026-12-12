@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[60018]=[{"season":1,"episodes":[{"n":1,"name":"Des mers aux cieux","runtime":60,"air":"2013-09-20"},{"n":2,"name":"L'aube des mammifères","runtime":60,"air":"2013-09-27"}]}];

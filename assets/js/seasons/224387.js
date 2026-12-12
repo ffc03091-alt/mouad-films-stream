@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[224387]=[{"season":1,"episodes":[{"n":1,"name":"Rivalités","runtime":48,"air":"2023-05-10"},{"n":2,"name":"À Rome, fais comme...","runtime":47,"air":"2023-05-10"},{"n":3,"name":"Ce qu'il faut faire","runtime":41,"air":"2023-05-10"},{"n":4,"name":"La dernière pharaonne","runtime":44,"air":"2023-05-10"}]}];

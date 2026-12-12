@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[221802]=[{"season":1,"episodes":[{"n":1,"name":"Je survivrai","runtime":54,"air":"2023-04-27"},{"n":2,"name":"La dream team","runtime":49,"air":"2023-04-27"},{"n":3,"name":"Je te confie mon cœur","runtime":45,"air":"2023-04-27"},{"n":4,"name":"L'alarme","runtime":43,"air":"2023-04-27"}]}];

@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[312423]=[{"season":1,"episodes":[{"n":1,"name":"La consécration","runtime":60,"air":"2026-02-16"},{"n":2,"name":"L'aventure déraille","runtime":51,"air":"2026-02-16"},{"n":3,"name":"La fin de l'illusion","runtime":54,"air":"2026-02-16"}]}];

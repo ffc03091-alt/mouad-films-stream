@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[13643]=[{"season":1,"episodes":[{"n":1,"name":"Enfer blanc","runtime":60,"air":"2004-11-14"},{"n":2,"name":"Des hommes en colère","runtime":60,"air":"2004-11-21"},{"n":3,"name":"Les jours sombres","runtime":60,"air":"2004-11-28"},{"n":4,"name":"L'appel du destin","runtime":60,"air":"2004-12-05"}]}];

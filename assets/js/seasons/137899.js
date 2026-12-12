@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[137899]=[{"season":1,"episodes":[{"n":1,"name":"Aucun signal","runtime":58,"air":"2021-11-05"},{"n":2,"name":"Un faisceau d'embrouilles","runtime":62,"air":"2021-11-05"},{"n":3,"name":"D'autres questions ?","runtime":70,"air":"2021-11-05"}]}];

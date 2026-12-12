@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[275571]=[{"season":1,"episodes":[{"n":1,"name":"La tempête s'annonce","runtime":61,"air":"2024-12-04"},{"n":2,"name":"Son heure de gloire","runtime":56,"air":"2024-12-04"},{"n":3,"name":"Le jour du destin","runtime":59,"air":"2024-12-04"},{"n":4,"name":"La tempête s'éloigne","runtime":59,"air":"2024-12-04"}]}];

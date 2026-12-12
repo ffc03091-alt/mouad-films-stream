@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[286840]=[{"season":1,"episodes":[{"n":1,"name":"Chapitre 1 : Les Braqueurs","runtime":47,"air":"2025-04-16"},{"n":2,"name":"Chapitre 2 : Les Flics","runtime":46,"air":"2025-04-16"},{"n":3,"name":"Chapitre 3 : Flics ou Braqueurs ?","runtime":41,"air":"2025-04-16"}]}];

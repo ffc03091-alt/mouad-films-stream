@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[130245]=[{"season":1,"episodes":[{"n":1,"name":"La joie d'être en famille","runtime":41,"air":"2021-08-31"},{"n":2,"name":"La joie de l'équilibre","runtime":45,"air":"2021-08-31"},{"n":3,"name":"La joie du lâcher-prise","runtime":41,"air":"2021-08-31"}]}];

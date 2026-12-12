@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[133723]=[{"season":1,"episodes":[{"n":1,"name":"Gryffondor vs Poufsouffle","runtime":44,"air":"2021-11-28"},{"n":2,"name":"Serdaigle vs Serpentard","runtime":44,"air":"2021-12-05"},{"n":3,"name":"Gryffondor vs Serpentard","runtime":44,"air":"2021-12-12"},{"n":4,"name":"La grande finale","runtime":44,"air":"2021-12-19"}]}];

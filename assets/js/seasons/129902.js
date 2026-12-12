@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[129902]=[{"season":1,"episodes":[{"n":1,"name":"Comment mettre un masque","runtime":3,"air":"2021-08-11"},{"n":2,"name":"Apprendre à cuisiner","runtime":3,"air":"2021-08-11"},{"n":3,"name":"Le visionnage boulimique","runtime":3,"air":"2021-08-11"}]}];

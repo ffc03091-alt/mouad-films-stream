@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#080808" />
+  <title>Live TV - Mouad Films</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://logo.twoapistack.work" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/live.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23E50914'/%3E%3Cpath d='M38 30l30 20-30 20z' fill='%23fff'/%3E%3C/svg%3E" />
+</head>
+<body>
+
+<div class="shell">
+
+  <aside class="sidebar" id="sidebar">
+    <a class="sb-logo" href="index.html">
+      <span class="sb-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+      <span class="sb-word">Mouad<span>Films</span></span>
+    </a>
+    <div class="profile-box" data-goto="settings">
+      <span class="avatar" id="profileAvatar">M</span>
+      <span class="p-info"><b id="profileName">Profil 1</b><span>Membre</span></span>
+    </div>
+    <nav class="sb-group" id="sbNav"></nav>
+    <div class="sb-cta">
+      <a class="btn btn-primary btn-block btn-sm" href="index.html#plans">S'abonner</a>
+      <a class="btn btn-ghost btn-block btn-sm" href="index.html">Retour a l'accueil</a>
+    </div>
+  </aside>
+
+  <div class="main-area">
+
+    <header class="topbar">
+      <button class="icon-btn tb-burger" id="tbBurger" aria-label="Menu">
+        <svg viewBox="0 0 24 24"><path d="M3 6h18v2H3zM3 11h18v2H3zM3 16h18v2H3z"/></svg>
+      </button>
+      <nav class="tb-tabs" id="tbNav"></nav>
+      <div class="tb-tools">
+        <span class="live-badge"><span class="live-dot"></span>En direct</span>
+        <a class="btn btn-ghost btn-sm" href="index.html">Accueil</a>
+      </div>
+    </header>
+
+    <main class="live-page">
+
+      <section class="live-hero">
+        <div class="live-hero-txt">
+          <span class="hero-tag"><span class="live-dot"></span>Live TV</span>
+          <h1>Plus de 200 chaines<br>en direct</h1>
+          <p>Sport, films, series, dessins animes, actualites et chaines marocaines. Choisissez une chaine, le lecteur s'ouvre ici meme.</p>
+          <div class="live-hero-stats">
+            <span><b id="chanCount">70</b>chaines listees</span>
+            <span><b>11</b>categories</span>
+            <span><b>HD</b>qualite</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="live-watch" id="liveStage">
+        <div class="lw-player" id="lwPlayer">
+          <div class="live-frame-wrap">
+            <iframe id="liveFrame" class="live-frame" title="Live TV" allow="autoplay; fullscreen; encrypted-media; picture-in-picture; clipboard-write" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            <div class="live-cover" id="liveCover">
+              <div class="lc-in">
+                <span class="lc-icon">
+                  <svg viewBox="0 0 24 24"><path d="M3 5h18v12H3zm2 2v8h14V7zM8 19h8v2H8z"/></svg>
+                </span>
+                <h2>Choisissez une chaine</h2>
+                <p>Cliquez sur une chaine ci-dessous pour lancer le direct.</p>
+                <div class="lc-steps">
+                  <span class="lc-step"><b>1</b> Cliquez sur une chaine</span>
+                  <span class="lc-step"><b>2</b> Acceptez les conditions Drama Live</span>
+                  <span class="lc-step"><b>3</b> Menu <em>FG Code</em> et entrez <code>232425</code></span>
+                </div>
+                <p class="lc-note">Le code <code>232425</code> est memorise par le fournisseur : il ne sera demande qu'une seule fois.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="lw-side">
+          <div class="lw-now">
+            <img id="nowLogo" class="lw-now-logo" alt="" referrerpolicy="no-referrer" />
+            <div class="lw-now-txt">
+              <span class="lw-live"><span class="live-dot"></span>En direct</span>
+              <b id="nowTitle">Aucune chaine selectionnee</b>
+            </div>
+          </div>
+          <div class="lw-btns">
+            <button class="btn btn-primary btn-sm" id="btnFullLive" type="button">Plein ecran</button>
+            <button class="btn btn-ghost btn-sm" id="btnReloadLive" type="button">Recharger</button>
+            <button class="btn btn-ghost btn-sm" id="btnClosePlayer" type="button">Fermer</button>
+            <a class="btn btn-ghost btn-sm" href="https://web.dramalive.cc/" target="_blank" rel="noopener noreferrer">Onglet</a>
+          </div>
+          <p class="lw-note">Lecture fournie par Drama Live. Si le lecteur reste noir, ouvrez le live dans un onglet puis revenez : le code reste memorise.</p>
+        </div>
+      </section>
+
+      <section class="sec live-sec">
+        <div class="sec-head">
+          <h2>Chaines en direct</h2>
+          <span class="count" id="chanCount2">70 chaines</span>
+        </div>
+        <div class="live-tools">
+          <label class="live-search">
+            <svg viewBox="0 0 24 24"><path d="M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16Zm10 2.6-4.6-4.6 1.4-1.4 4.6 4.6L20 20.6z"/></svg>
+            <input id="liveSearch" type="search" placeholder="Rechercher une chaine..." autocomplete="off" />
+          </label>
+          <div class="live-cats" id="liveCats"></div>
+        </div>
+        <div class="chan-grid" id="chanGrid"></div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <span id="copy">Mouad Films</span>
+      <a href="index.html">Accueil</a>
+      <a href="index.html#live">Live TV (apercu)</a>
+    </footer>
+  </div>
+</div>
+
+<div class="live-theatre" id="liveTheatre">
+  <div class="lt-bar">
+    <span class="live-badge"><span class="live-dot"></span>En direct</span>
+    <span class="lt-title">Live TV \u00b7 Drama Live</span>
+    <div class="lt-tools">
+      <button class="btn btn-ghost btn-sm" id="btnTheatreFull" type="button">Plein ecran</button>
+      <button class="btn btn-ghost btn-sm" id="btnTheatreReload" type="button">Recharger</button>
+      <a class="btn btn-ghost btn-sm" href="https://web.dramalive.cc/" target="_blank" rel="noopener noreferrer">Onglet</a>
+      <button class="icon-btn lt-close" id="btnTheatreClose" type="button" aria-label="Fermer">
+        <svg viewBox="0 0 24 24"><path d="M6.4 5 12 10.6 17.6 5 19 6.4 13.4 12 19 17.6 17.6 19 12 13.4 6.4 19 5 17.6 10.6 12 5 6.4z"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="lt-frame"></div>
+</div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/channels.js"></script>
+<script src="assets/js/shell.js"></script>
+<script src="assets/js/live.js"></script>
+</body>
+</html>

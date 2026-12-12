@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[63647]=[{"season":1,"episodes":[{"n":1,"name":"Les Seigneurs","runtime":85,"air":"2015-12-14"},{"n":2,"name":"Les Imposteurs","runtime":85,"air":"2015-12-15"},{"n":3,"name":"Les Enfants","runtime":85,"air":"2015-12-16"}]}];

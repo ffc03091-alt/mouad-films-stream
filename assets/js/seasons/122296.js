@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[122296]=[{"season":1,"episodes":[{"n":1,"name":"Trouver sa voie","runtime":45,"air":"2022-01-28"},{"n":2,"name":"Contrôle","runtime":45,"air":"2022-01-28"},{"n":3,"name":"L'ombre de Michael","runtime":45,"air":"2022-01-29"},{"n":4,"name":"L'icône","runtime":45,"air":"2022-01-29"}]}];

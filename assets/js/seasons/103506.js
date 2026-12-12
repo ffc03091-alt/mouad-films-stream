@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[103506]=[{"season":1,"episodes":[{"n":1,"name":"Le terrain de chasse","runtime":57,"air":"2020-05-27"},{"n":2,"name":"La piste de l'argent","runtime":58,"air":"2020-05-27"},{"n":3,"name":"L'île tragique","runtime":55,"air":"2020-05-27"},{"n":4,"name":"La voix des victimes","runtime":57,"air":"2020-05-27"}]}];

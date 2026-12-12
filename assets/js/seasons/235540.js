@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[235540]=[{"season":1,"episodes":[{"n":1,"name":"L'étincelle","runtime":46,"air":"2023-10-11"},{"n":2,"name":"Premières impressions","runtime":44,"air":"2023-10-11"},{"n":3,"name":"Où est ma Juul ?","runtime":52,"air":"2023-10-11"},{"n":4,"name":"Milliardaires, du jour au lendemain","runtime":48,"air":"2023-10-11"}]}];

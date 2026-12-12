@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[313338]=[{"season":1,"episodes":[{"n":1,"name":"Le dernier message","runtime":40,"air":"2026-03-06"},{"n":2,"name":"L’influenceur criminel","runtime":54,"air":"2026-03-06"}]}];

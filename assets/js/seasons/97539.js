@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[97539]=[{"season":1,"episodes":[{"n":1,"name":"Le combat du siècle","runtime":46,"air":"2020-03-20"},{"n":2,"name":"Par ses propres moyens","runtime":50,"air":"2020-03-20"},{"n":3,"name":"La Walker Girl","runtime":49,"air":"2020-03-20"},{"n":4,"name":"La femme noire à l'honneur","runtime":46,"air":"2020-03-20"}]}];

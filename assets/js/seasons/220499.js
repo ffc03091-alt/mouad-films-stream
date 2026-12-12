@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[220499]=[{"season":1,"episodes":[{"n":1,"name":"Le pilote","runtime":60,"air":"2023-03-08"},{"n":2,"name":"Le détournement","runtime":43,"air":"2023-03-08"},{"n":3,"name":"L'interception","runtime":56,"air":"2023-03-08"}]}];

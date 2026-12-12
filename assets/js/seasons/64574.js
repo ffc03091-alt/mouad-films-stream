@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[64574]=[{"season":1,"episodes":[{"n":1,"name":"La terre","runtime":60,"air":"2010-01-19"},{"n":2,"name":"L'eau","runtime":60,"air":"2010-01-26"},{"n":3,"name":"Le vent","runtime":60,"air":"2010-02-02"},{"n":4,"name":"Le feu","runtime":60,"air":"2010-02-09"},{"n":5,"name":"L'homme","runtime":60,"air":"2010-02-23"}]}];

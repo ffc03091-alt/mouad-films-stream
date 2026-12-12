@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[237806]=[{"season":1,"episodes":[{"n":1,"name":"Une histoire d'amour","runtime":52,"air":"2023-11-01"},{"n":2,"name":"Liz","runtime":47,"air":"2023-11-01"},{"n":3,"name":"Jens","runtime":50,"air":"2023-11-01"},{"n":4,"name":"À toi pour toujours","runtime":44,"air":"2023-11-01"}]}];

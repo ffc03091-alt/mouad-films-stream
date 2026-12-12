@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[225292]=[{"season":1,"episodes":[{"n":1,"name":"Mauvais sang","runtime":55,"air":"2023-05-17"},{"n":2,"name":"Une adaptabilité extrême","runtime":49,"air":"2023-05-17"},{"n":3,"name":"Jusqu'à l'obsession","runtime":47,"air":"2023-05-17"},{"n":4,"name":"Mon dernier souffle","runtime":52,"air":"2023-05-17"}]}];

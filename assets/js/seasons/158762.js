@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[158762]=[{"season":1,"episodes":[{"n":1,"name":"Le crime","runtime":61,"air":"2022-03-16"},{"n":2,"name":"La poursuite","runtime":62,"air":"2022-03-16"},{"n":3,"name":"Argent maudit","runtime":59,"air":"2022-03-16"}]}];

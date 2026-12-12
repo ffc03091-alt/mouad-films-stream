@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[245219]=[{"season":1,"episodes":[{"n":1,"name":"L'homme de l'Ohio","runtime":53,"air":"2025-11-06"},{"n":2,"name":"Militants de la première heure","runtime":48,"air":"2025-11-06"},{"n":3,"name":"Casus belli","runtime":48,"air":"2025-11-06"},{"n":4,"name":"Le destin de la république","runtime":67,"air":"2025-11-06"}]}];

@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[259684]=[{"season":1,"episodes":[{"n":1,"name":"Le portillon de départ","runtime":52,"air":"2024-08-01"},{"n":2,"name":"Le couloir intérieur","runtime":46,"air":"2024-08-01"},{"n":3,"name":"Argent propre et mains sales","runtime":51,"air":"2024-08-01"},{"n":4,"name":"Photo-finish","runtime":41,"air":"2024-08-01"}]}];

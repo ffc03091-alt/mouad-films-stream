@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[69959]=[{"season":1,"episodes":[{"n":1,"name":"Alain Passard","runtime":45,"air":"2016-09-02"},{"n":2,"name":"Alexandre Couillon","runtime":45,"air":"2016-09-02"},{"n":3,"name":"Adeline Grattard","runtime":46,"air":"2016-09-02"},{"n":4,"name":"Michel Troisgros","runtime":49,"air":"2016-09-02"}]}];

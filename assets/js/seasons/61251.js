@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[61251]=[{"season":1,"episodes":[{"n":1,"name":"Que la guerre commence","runtime":60,"air":"2014-08-07"},{"n":2,"name":"Un pour tous","runtime":60,"air":"2014-08-14"},{"n":3,"name":"Machine de guerre","runtime":60,"air":"2014-08-21"}]}];

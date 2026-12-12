@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[86850]=[{"season":1,"episodes":[{"n":1,"name":"Les règles de la bête","runtime":90,"air":"2020-01-01"},{"n":2,"name":"Vaisseau sanguin","runtime":90,"air":"2020-01-02"},{"n":3,"name":"Sombre boussole","runtime":90,"air":"2020-01-03"}]}];

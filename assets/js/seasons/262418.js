@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[262418]=[{"season":1,"episodes":[{"n":1,"name":"C'est pas de l'argent facile","runtime":42,"air":"2024-09-05"},{"n":2,"name":"Une dette à payer","runtime":42,"air":"2024-09-05"},{"n":3,"name":"Des larmes de sang","runtime":44,"air":"2024-09-05"},{"n":4,"name":"Kenni a laissé des preuves","runtime":40,"air":"2024-09-05"}]}];

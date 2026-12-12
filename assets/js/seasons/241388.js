@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[241388]=[{"season":1,"episodes":[{"n":1,"name":"Dans la tanière du lion","runtime":32,"air":"2025-08-01"},{"n":2,"name":"Légendes et mensonges","runtime":32,"air":"2025-08-01"},{"n":3,"name":"Perdu et retrouvé","runtime":31,"air":"2025-08-01"},{"n":4,"name":"La dernière panthère","runtime":30,"air":"2025-08-01"}]}];

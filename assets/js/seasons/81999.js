@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[81999]=[{"season":1,"episodes":[{"n":1,"name":"Tueurs en série","runtime":48,"air":"2018-08-24"},{"n":2,"name":"Enlèvements","runtime":48,"air":"2018-08-24"},{"n":3,"name":"Chefs de secte","runtime":49,"air":"2018-08-24"},{"n":4,"name":"Chefs mafieux","runtime":48,"air":"2018-08-31"}]}];

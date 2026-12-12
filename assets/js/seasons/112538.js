@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[112538]=[{"season":1,"episodes":[{"n":1,"name":"Pas de Noël sans sapin","runtime":48,"air":"2020-11-27"},{"n":2,"name":"Saucisses et salade de pommes de terre","runtime":50,"air":"2020-11-27"},{"n":3,"name":"Le plus beau Noël de l'année","runtime":45,"air":"2020-11-27"}]}];

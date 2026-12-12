@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[61585]=[{"season":1,"episodes":[{"n":1,"name":"La Pharmacie","runtime":66,"air":"2014-11-02"},{"n":2,"name":"Marée Montante","runtime":58,"air":"2014-11-02"},{"n":3,"name":"Un Chemin Différent","runtime":56,"air":"2014-11-03"},{"n":4,"name":"La Sécurité","runtime":63,"air":"2014-11-03"}]}];

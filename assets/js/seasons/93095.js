@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[93095]=[{"season":1,"episodes":[{"n":1,"name":"Le Pouvoir par le sang","runtime":78,"air":"2019-08-27"},{"n":2,"name":"La Chute","runtime":69,"air":"2019-08-27"}]}];

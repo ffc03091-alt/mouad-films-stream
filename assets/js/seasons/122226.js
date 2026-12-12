@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[122226]=[{"season":1,"episodes":[{"n":1,"name":"Chafa","runtime":51,"air":"2024-01-09"},{"n":2,"name":"Lowak","runtime":41,"air":"2024-01-09"},{"n":3,"name":"Tuklo","runtime":44,"air":"2024-01-09"},{"n":4,"name":"Taloa","runtime":40,"air":"2024-01-09"},{"n":5,"name":"Maya","runtime":37,"air":"2024-01-09"}]}];

@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[95568]=[{"season":1,"episodes":[{"n":1,"name":"La naissance dun monstre","runtime":52,"air":"2017-11-09"},{"n":2,"name":"La revanche des Panzers","runtime":54,"air":"2017-11-09"},{"n":3,"name":"Le règne des chars","runtime":55,"air":"2017-11-16"},{"n":4,"name":"Un monstre de technologie","runtime":53,"air":"2017-11-09"}]}];

@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[222314]=[{"season":1,"episodes":[{"n":1,"name":"Hackers en tous genres","runtime":61,"air":"2023-04-12"},{"n":2,"name":"Le rêve américain","runtime":52,"air":"2023-04-12"},{"n":3,"name":"Les cadavres ne parlent pas","runtime":62,"air":"2023-04-12"}]}];

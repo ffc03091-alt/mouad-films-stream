@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[103759]=[{"season":1,"episodes":[{"n":1,"name":"Le tunnel","runtime":46,"air":"2020-05-24"},{"n":2,"name":"Les baraques","runtime":50,"air":"2020-05-24"},{"n":3,"name":"Le combat","runtime":47,"air":"2020-05-24"},{"n":4,"name":"Le colonel","runtime":46,"air":"2020-05-24"}]}];

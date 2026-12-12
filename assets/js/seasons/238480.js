@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[238480]=[{"season":1,"episodes":[{"n":1,"name":"Querer","runtime":47,"air":"2024-10-17"},{"n":2,"name":"Mentir","runtime":54,"air":"2024-10-24"},{"n":3,"name":"Juger","runtime":64,"air":"2024-10-31"},{"n":4,"name":"Perdre","runtime":56,"air":"2024-11-07"}]}];

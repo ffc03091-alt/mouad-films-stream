@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[61132]=[{"season":1,"episodes":[{"n":1,"name":"La grande guerre - Honneur aux vainqueurs","runtime":90,"air":"2014-05-26"},{"n":2,"name":"La revanche des vaincus - Une nouvelle guerre","runtime":90,"air":"2014-05-27"},{"n":3,"name":"Hitler et Staline - Le prix de la paix","runtime":90,"air":"2014-05-28"}]}];

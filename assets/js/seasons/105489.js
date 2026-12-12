@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[105489]=[{"season":1,"episodes":[{"n":1,"name":"La loi de la mafia","runtime":48,"air":"2020-07-22"},{"n":2,"name":"Des parrains sous surveillance","runtime":44,"air":"2020-07-22"},{"n":3,"name":"Le jour du jugement","runtime":62,"air":"2020-07-22"}]}];

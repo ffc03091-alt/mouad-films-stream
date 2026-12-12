@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[155973]=[{"season":1,"episodes":[{"n":1,"name":"Aptitude à communiquer","runtime":32,"air":"2022-01-11"},{"n":2,"name":"Intelligence exceptionnelle","runtime":31,"air":"2022-01-18"},{"n":3,"name":"Qualités athlétiques","runtime":33,"air":"2022-01-25"},{"n":4,"name":"Capacités sensorielles","runtime":30,"air":"2022-02-15"}]}];

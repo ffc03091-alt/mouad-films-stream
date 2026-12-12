@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[89764]=[{"season":1,"episodes":[{"n":1,"name":"Ponyo est là","runtime":45,"air":"2019-02-24"},{"n":2,"name":"Dessiner le réel","runtime":45,"air":"2019-03-30"},{"n":3,"name":"Aller de l'avant - La menace","runtime":45,"air":"2019-04-21"},{"n":4,"name":"Pas d'excuses faciles","runtime":45,"air":"2019-05-26"}]}];

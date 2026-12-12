@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[113987]=[{"season":1,"episodes":[{"n":1,"name":"La vie en rose","runtime":55,"air":"2021-12-06"},{"n":2,"name":"Pas de commentaires","runtime":48,"air":"2021-12-13"},{"n":3,"name":"Fragile","runtime":46,"air":"2021-12-20"},{"n":4,"name":"Les bons et les méchants","runtime":47,"air":"2021-12-27"}]}];

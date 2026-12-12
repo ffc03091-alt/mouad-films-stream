@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[76304]=[{"season":1,"episodes":[{"n":1,"name":"Une force exceptionnelle","runtime":60,"air":"2018-01-11"},{"n":2,"name":"Esprit de conquête","runtime":60,"air":"2018-01-18"},{"n":3,"name":"La science en marche","runtime":60,"air":"2018-01-25"}]}];

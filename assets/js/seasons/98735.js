@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[98735]=[{"season":1,"episodes":[{"n":1,"name":"Rendre justice à Danny","runtime":61,"air":"2020-02-05"},{"n":2,"name":"Dieu aime la vérité","runtime":59,"air":"2020-02-05"},{"n":3,"name":"Des dealers en blouse blanche","runtime":48,"air":"2020-02-05"},{"n":4,"name":"L'espoir au bout du tunnel","runtime":49,"air":"2020-02-05"}]}];

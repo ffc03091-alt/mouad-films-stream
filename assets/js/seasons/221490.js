@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[221490]=[{"season":1,"episodes":[{"n":1,"name":"LA RECONSTRUCTION","runtime":48,"air":"2023-03-09"},{"n":2,"name":"LE RETOUR","runtime":57,"air":"2023-03-09"},{"n":3,"name":"JUSQU'À LA VICTOIRE","runtime":60,"air":"2023-03-09"}]}];

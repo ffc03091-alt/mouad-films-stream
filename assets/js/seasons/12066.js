@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[12066]=[{"season":1,"episodes":[{"n":1,"name":"Directives prioritaires","runtime":91,"air":"2001-01-04"},{"n":2,"name":"Confrontation","runtime":90,"air":"2001-01-11"},{"n":3,"name":"Résurrection","runtime":90,"air":"2001-01-18"},{"n":4,"name":"Ultime combat","runtime":88,"air":"2001-01-25"}]}];

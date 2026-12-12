@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[213612]=[{"season":1,"episodes":[{"n":1,"name":"L'incroyable réseau de la nature","runtime":50,"air":"2024-04-17"},{"n":2,"name":"Le rythme de la vie","runtime":50,"air":"2024-04-17"},{"n":3,"name":"Le point de rupture","runtime":52,"air":"2024-04-17"},{"n":4,"name":"La voie de la guérison","runtime":50,"air":"2024-04-17"}]}];

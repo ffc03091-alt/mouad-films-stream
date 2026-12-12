@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[318918]=[{"season":1,"episodes":[{"n":1,"name":"Histoires extraordinaires d'East Blue","runtime":33,"air":"2026-09-29"},{"n":2,"name":"Grand Line, aventures en grand","runtime":34,"air":"2026-09-29"}]}];

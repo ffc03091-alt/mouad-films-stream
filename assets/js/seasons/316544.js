@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[316544]=[{"season":1,"episodes":[{"n":1,"name":"C'était écrit","runtime":54,"air":"2026-04-16"},{"n":2,"name":"Le meilleur du monde","runtime":58,"air":"2026-04-16"},{"n":3,"name":"Qui a dit que j'étais fini ?","runtime":56,"air":"2026-04-16"}]}];

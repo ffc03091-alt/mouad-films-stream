@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[321596]=[{"season":1,"episodes":[{"n":1,"name":"James face à la vie","runtime":50,"air":"2026-05-21"},{"n":2,"name":"James contre le monde","runtime":58,"air":"2026-05-21"},{"n":3,"name":"James contre James","runtime":43,"air":"2026-05-21"}]}];

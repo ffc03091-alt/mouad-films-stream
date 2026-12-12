@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[67673]=[{"season":1,"episodes":[{"n":1,"name":"Un engin du tonnerre","runtime":85,"air":"2016-09-05"},{"n":2,"name":"La première place","runtime":81,"air":"2016-09-06"},{"n":3,"name":"Tournés vers l'avenir","runtime":81,"air":"2016-09-07"}]}];

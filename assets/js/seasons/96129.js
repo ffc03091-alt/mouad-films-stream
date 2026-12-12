@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[96129]=[{"season":1,"episodes":[{"n":1,"name":"Le chat et les souris","runtime":65,"air":"2019-12-18"},{"n":2,"name":"Un meurtre pour des clics","runtime":57,"air":"2019-12-18"},{"n":3,"name":"Coup de filet sur la toile","runtime":63,"air":"2019-12-18"}]}];

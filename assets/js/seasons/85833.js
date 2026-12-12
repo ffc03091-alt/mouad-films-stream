@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[85833]=[{"season":1,"episodes":[{"n":1,"name":"Diabolique séducteur","runtime":53,"air":"2019-01-24"},{"n":2,"name":"L'un d'entre nous","runtime":57,"air":"2019-01-24"},{"n":3,"name":"Pas vraiment mon tour de garde","runtime":51,"air":"2019-01-24"},{"n":4,"name":"Brûle, Bundy, brûle !","runtime":74,"air":"2019-01-24"}]}];

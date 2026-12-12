@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[95417]=[{"season":1,"episodes":[{"n":1,"name":"Les ravages du maquillage","runtime":58,"air":"2019-11-27"},{"n":2,"name":"Un vapotage d'enfer","runtime":60,"air":"2019-11-27"},{"n":3,"name":"Les commodes tueuses","runtime":59,"air":"2019-11-27"},{"n":4,"name":"L'hypocrisie du recyclage","runtime":58,"air":"2019-11-27"}]}];

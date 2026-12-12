@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[231483]=[{"season":1,"episodes":[{"n":1,"name":"Le voyage commence","runtime":34,"air":"2023-08-30"},{"n":2,"name":"Une découverte inattendue","runtime":45,"air":"2023-08-30"},{"n":3,"name":"La fin des zones bleues ?","runtime":39,"air":"2023-08-30"},{"n":4,"name":"Le futur de la longévité","runtime":40,"air":"2023-08-30"}]}];

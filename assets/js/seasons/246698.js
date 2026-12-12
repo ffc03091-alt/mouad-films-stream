@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[246698]=[{"season":1,"episodes":[{"n":1,"name":"Mais où est-ce que j'ai atterri ?","runtime":63,"air":"2024-03-05"},{"n":2,"name":"Lavage de cerveau","runtime":63,"air":"2024-03-05"},{"n":3,"name":"À qui profite...","runtime":66,"air":"2024-03-05"}]}];

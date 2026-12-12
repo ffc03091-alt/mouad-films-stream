@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[213134]=[{"season":1,"episodes":[{"n":1,"name":"Le gamin de Seattle","runtime":38,"air":"2022-11-17"},{"n":2,"name":"On fait un deal ?","runtime":44,"air":"2022-11-17"},{"n":3,"name":"Les porteurs de mauvaises nouvelles","runtime":37,"air":"2022-11-17"},{"n":4,"name":"Atterrissage forcé","runtime":42,"air":"2022-11-17"}]}];

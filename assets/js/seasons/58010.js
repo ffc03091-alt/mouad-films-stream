@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[58010]=[{"season":1,"episodes":[{"n":1,"name":"Les fantômes du passé","runtime":60,"air":"2013-09-05"},{"n":2,"name":"La couverture bleue","runtime":60,"air":"2013-09-12"},{"n":3,"name":"Jeu dangereux","runtime":60,"air":"2013-09-19"}]}];

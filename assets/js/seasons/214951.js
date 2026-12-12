@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[214951]=[{"season":1,"episodes":[{"n":1,"name":"Un endroit magique","runtime":43,"air":"2022-11-20"},{"n":2,"name":"La splendeur de l'hiver","runtime":45,"air":"2022-11-20"},{"n":3,"name":"Renaissance","runtime":40,"air":"2022-11-20"},{"n":4,"name":"Un héritage qui perdure","runtime":40,"air":"2022-11-20"}]}];

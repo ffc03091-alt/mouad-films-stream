@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[102395]=[{"season":1,"episodes":[{"n":1,"name":"Héros malgré lui","runtime":80,"air":"2020-05-25"},{"n":2,"name":"Au service de Lincoln","runtime":80,"air":"2020-05-26"},{"n":3,"name":"Le défenseur de la liberté","runtime":80,"air":"2020-05-27"}]}];

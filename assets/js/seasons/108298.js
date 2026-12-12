@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[108298]=[{"season":1,"episodes":[{"n":1,"name":"Une civile dans l'espace","runtime":44,"air":"2020-09-16"},{"n":2,"name":"Alerte rouge","runtime":42,"air":"2020-09-16"},{"n":3,"name":"Défaillance majeure","runtime":41,"air":"2020-09-16"},{"n":4,"name":"Vers un nouveau départ","runtime":53,"air":"2020-09-16"}]}];

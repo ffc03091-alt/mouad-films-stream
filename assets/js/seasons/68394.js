@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[68394]=[{"season":1,"episodes":[{"n":1,"name":"Le voyage / La raid","runtime":100,"air":"2018-12-22"},{"n":2,"name":"L'évasion / Le siège","runtime":100,"air":"2018-12-23"}]}];

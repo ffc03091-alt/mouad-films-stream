@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[80865]=[{"season":1,"episodes":[{"n":1,"name":"Au-delà des raisons Saison 1","runtime":54,"air":"2017-03-31"}]},{"season":2,"episodes":[{"n":1,"name":"Au-delà des raisons Saison 2","runtime":67,"air":"2018-05-18"}]},{"season":3,"episodes":[{"n":1,"name":"Épisode 1","runtime":56,"air":"2019-08-23"}]}];

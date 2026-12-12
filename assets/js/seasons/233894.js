@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[233894]=[{"season":1,"episodes":[{"n":1,"name":"S'envoler pour l'inconnu","runtime":42,"air":"2023-09-08"},{"n":2,"name":"Le brassard du capitaine","runtime":37,"air":"2023-09-08"},{"n":3,"name":"Frissons d'excitation","runtime":41,"air":"2023-09-08"},{"n":4,"name":"Enterrer tous ses rêves","runtime":35,"air":"2023-09-08"}]}];

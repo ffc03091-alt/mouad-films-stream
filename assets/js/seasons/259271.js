@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[259271]=[{"season":1,"episodes":[{"n":1,"name":"L'amour des singes","runtime":57,"air":"2024-08-18"},{"n":2,"name":"Un singe en furie","runtime":54,"air":"2024-08-25"},{"n":3,"name":"Une balle dans la tête","runtime":56,"air":"2024-09-01"},{"n":4,"name":"L'île fantastique","runtime":57,"air":"2024-09-08"}]}];

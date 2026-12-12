@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[224009]=[{"season":1,"episodes":[{"n":1,"name":"Emergence","runtime":52,"air":"2023-05-21"},{"n":2,"name":"La traque","runtime":60,"air":"2023-05-28"},{"n":3,"name":"Damas","runtime":57,"air":"2023-06-04"},{"n":4,"name":"La découverte","runtime":58,"air":"2023-06-11"}]}];

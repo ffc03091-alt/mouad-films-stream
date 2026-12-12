@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[59183]=[{"season":1,"episodes":[{"n":1,"name":"Un petit bourg sans histoire","runtime":46,"air":"2013-08-04"},{"n":2,"name":"Le jour des larmes","runtime":47,"air":"2013-08-05"},{"n":3,"name":"L'enfant du malheur","runtime":48,"air":"2013-08-11"},{"n":4,"name":"Le jour des morts","runtime":48,"air":"2013-08-18"}]}];

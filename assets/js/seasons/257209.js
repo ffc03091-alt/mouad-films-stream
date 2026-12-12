@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[257209]=[{"season":1,"episodes":[{"n":1,"name":"Le dealer de pop","runtime":41,"air":"2024-07-24"},{"n":2,"name":"Les affaires sont les affaires","runtime":42,"air":"2024-07-24"},{"n":3,"name":"De l'argent sale","runtime":44,"air":"2024-07-24"}]}];

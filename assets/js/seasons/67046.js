@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[67046]=[{"season":1,"episodes":[{"n":1,"name":"La tempête","runtime":60,"air":"2016-08-23"},{"n":2,"name":"Sous la surface","runtime":60,"air":"2016-08-30"},{"n":3,"name":"Glenarvon Loch","runtime":60,"air":"2016-09-06"},{"n":4,"name":"Adam et Grace","runtime":60,"air":"2016-09-13"}]}];

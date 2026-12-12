@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[213762]=[{"season":1,"episodes":[{"n":1,"name":"Compte à régler","runtime":40,"air":"2022-11-03"},{"n":2,"name":"Une équipe, un chef","runtime":40,"air":"2022-11-03"},{"n":3,"name":"Tout ou rien","runtime":43,"air":"2022-11-03"}]}];

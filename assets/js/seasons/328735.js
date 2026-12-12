@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[328735]=[{"season":1,"episodes":[{"n":1,"name":"Adresse : 1122 King Road","runtime":44,"air":"2026-07-29"},{"n":2,"name":"L'intrusion","runtime":44,"air":"2026-07-29"},{"n":3,"name":"Pour l'éternité","runtime":44,"air":"2026-07-29"}]}];

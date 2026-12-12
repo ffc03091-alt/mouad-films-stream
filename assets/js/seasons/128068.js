@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[128068]=[{"season":1,"episodes":[{"n":1,"name":"Guillaume","runtime":44,"air":"2021-08-13"},{"n":2,"name":"Inès","runtime":50,"air":"2021-08-13"},{"n":3,"name":"Daco","runtime":47,"air":"2021-08-13"},{"n":4,"name":"Nora","runtime":54,"air":"2021-08-13"},{"n":5,"name":"Fred","runtime":54,"air":"2021-08-13"}]}];

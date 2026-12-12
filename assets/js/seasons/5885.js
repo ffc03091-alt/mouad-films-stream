@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[5885]=[{"season":1,"episodes":[{"n":1,"name":"The color of magic","runtime":98,"air":"2008-03-23"},{"n":2,"name":"The light fantastic","runtime":93,"air":"2008-03-24"}]}];

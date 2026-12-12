@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[325188]=[{"season":1,"episodes":[{"n":1,"name":"Elle a fini par craquer","runtime":56,"air":"2026-07-01"},{"n":2,"name":"Explosion dans le Midwest","runtime":55,"air":"2026-07-01"},{"n":3,"name":"Craindre son prochain","runtime":52,"air":"2026-07-01"},{"n":4,"name":"La mandataire","runtime":61,"air":"2026-07-01"}]}];

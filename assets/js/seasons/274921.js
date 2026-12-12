@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[274921]=[{"season":1,"episodes":[{"n":1,"name":"La vague","runtime":44,"air":"2024-11-24"},{"n":2,"name":"En Thaïlande","runtime":44,"air":"2024-11-24"},{"n":3,"name":"Le Flash Info","runtime":44,"air":"2024-11-25"},{"n":4,"name":"Sauvetage","runtime":44,"air":"2024-11-25"}]}];

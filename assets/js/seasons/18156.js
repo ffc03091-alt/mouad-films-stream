@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[18156]=[{"season":1,"episodes":[{"n":1,"name":"L'entremetteuse","runtime":58,"air":"2009-10-04"},{"n":2,"name":"Malentendus amoureux","runtime":58,"air":"2009-10-11"},{"n":3,"name":"Quand les cœurs chavirent","runtime":58,"air":"2009-10-18"},{"n":4,"name":"L'heureux dénouement","runtime":58,"air":"2009-10-25"}]}];

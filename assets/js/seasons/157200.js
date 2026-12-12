@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[157200]=[{"season":1,"episodes":[{"n":1,"name":"Épisode 1 - Métamorphes","runtime":39,"air":"2024-04-21"},{"n":2,"name":"Épisode 2 - Petits génies","runtime":43,"air":"2024-04-21"},{"n":3,"name":"Épisode 3 - Des animaux connectés","runtime":44,"air":"2024-04-21"}]}];

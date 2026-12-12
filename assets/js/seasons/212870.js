@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[212870]=[{"season":1,"episodes":[{"n":1,"name":"La Saint-Valentin","runtime":52,"air":"2022-11-02"},{"n":2,"name":"La mort de Mr. California","runtime":54,"air":"2022-11-02"},{"n":3,"name":"Le procès de Sally McNeil","runtime":43,"air":"2022-11-02"}]}];

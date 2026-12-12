@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[296549]=[{"season":1,"episodes":[{"n":1,"name":"Une chance unique","runtime":39,"air":"2025-08-15"},{"n":2,"name":"Les Hunger Games","runtime":41,"air":"2025-08-15"},{"n":3,"name":"Ce qui a fait pencher la balance","runtime":44,"air":"2025-08-15"}]}];

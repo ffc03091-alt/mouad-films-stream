@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[195821]=[{"season":1,"episodes":[{"n":1,"name":"Aube","runtime":42,"air":"2022-09-08"},{"n":2,"name":"Crépuscule","runtime":42,"air":"2022-09-08"},{"n":3,"name":"Nuit noire","runtime":42,"air":"2022-09-08"},{"n":4,"name":"Aurore","runtime":43,"air":"2022-09-08"},{"n":5,"name":"Révélation","runtime":43,"air":"2022-09-08"}]}];

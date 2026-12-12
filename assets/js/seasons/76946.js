@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[76946]=[{"season":1,"episodes":[{"n":1,"name":"Du changement dans l'air","runtime":30,"air":"2018-02-08"},{"n":2,"name":"Construction difficile","runtime":27,"air":"2018-02-08"},{"n":3,"name":"La Présentation","runtime":27,"air":"2018-02-08"},{"n":4,"name":"De mal en pis…","runtime":27,"air":"2018-02-08"}]}];

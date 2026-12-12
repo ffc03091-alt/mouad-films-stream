@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[242845]=[{"season":1,"episodes":[{"n":1,"name":"1re partie : Le petit ami","runtime":46,"air":"2024-01-17"},{"n":2,"name":"2e partie : Gone Girl","runtime":46,"air":"2024-01-17"},{"n":3,"name":"3e partie : Les autres","runtime":43,"air":"2024-01-17"}]}];

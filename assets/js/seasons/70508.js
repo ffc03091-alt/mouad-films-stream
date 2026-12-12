@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[70508]=[{"season":1,"episodes":[{"n":1,"name":"La mission commence","runtime":60,"air":"2017-03-31"},{"n":2,"name":"Les zones de combat","runtime":67,"air":"2017-03-31"},{"n":3,"name":"Le prix de la victoire","runtime":70,"air":"2017-03-31"}]}];

@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[16591]=[{"season":1,"episodes":[{"n":1,"name":"Nées du feu","runtime":50,"air":"2006-09-29"},{"n":2,"name":"Aux sources de la vie","runtime":50,"air":"2006-10-06"},{"n":3,"name":"La force des éléments","runtime":50,"air":"2006-10-13"}]}];

@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[78435]=[{"season":1,"episodes":[{"n":1,"name":"Manhattan","runtime":66,"air":"2017-11-09"},{"n":2,"name":"Le roi du pari","runtime":48,"air":"2017-11-16"},{"n":3,"name":"Citizen Trump","runtime":50,"air":"2017-11-23"},{"n":4,"name":"La politique","runtime":58,"air":"2017-11-30"}]}];

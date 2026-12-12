@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[152336]=[{"season":1,"episodes":[{"n":1,"name":"Quoi de neuf, docteur ?","runtime":48,"air":"2021-12-10"},{"n":2,"name":"La grande évasion","runtime":40,"air":"2021-12-10"},{"n":3,"name":"Méfie-toi de Bhagavan","runtime":42,"air":"2021-12-10"}]}];

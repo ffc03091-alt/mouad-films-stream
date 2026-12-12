@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[216315]=[{"season":1,"episodes":[{"n":1,"name":"Le détenteur de la vérité","runtime":63,"air":"2023-02-09"},{"n":2,"name":"La vérité gagne","runtime":66,"air":"2023-02-09"},{"n":3,"name":"Le monde de Larry","runtime":74,"air":"2023-02-09"}]}];

@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[70779]=[{"season":1,"episodes":[{"n":1,"name":"Aventure de vacances","runtime":23,"air":"2016-03-04"},{"n":2,"name":"La grande finale","runtime":23,"air":"2016-03-04"},{"n":3,"name":"Rien que la vérité","runtime":23,"air":"2016-06-10"},{"n":4,"name":"Copines de chambre","runtime":23,"air":"2016-06-10"}]}];

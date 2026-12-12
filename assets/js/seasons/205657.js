@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[205657]=[{"season":1,"episodes":[{"n":1,"name":"La crème miracle","runtime":45,"air":"2022-09-21"},{"n":2,"name":"Deux monstres","runtime":45,"air":"2022-09-21"},{"n":3,"name":"De la poudre aux yeux","runtime":45,"air":"2022-09-21"},{"n":4,"name":"Le mal incarné","runtime":52,"air":"2022-09-21"}]}];

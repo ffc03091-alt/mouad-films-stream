@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[93521]=[{"season":1,"episodes":[{"n":1,"name":"Épisode 1","runtime":43,"air":"2019-10-05"},{"n":2,"name":"La prison de John Gacy","runtime":43,"air":"2019-10-12"},{"n":3,"name":"Épisode 3","runtime":43,"air":"2019-10-19"},{"n":4,"name":"La maison abandonnée de Ted Bundy","runtime":43,"air":"2019-10-26"}]}];

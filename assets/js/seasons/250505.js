@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[250505]=[{"season":1,"episodes":[{"n":1,"name":"Un amour de Bundle","runtime":52,"air":"2026-01-15"},{"n":2,"name":"Que la bataille commence","runtime":53,"air":"2026-01-15"},{"n":3,"name":"Pointée du doigt","runtime":56,"air":"2026-01-15"}]}];

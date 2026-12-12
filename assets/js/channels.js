@@ -1,0 +1,102 @@
+/* ==========================================================================
+   Live TV : chaines servies par Drama Live (code FG 232425).
+   Logos officiels du fournisseur : https://logo.twoapistack.work/img/channels/
+   ========================================================================== */
+
+const LIVE_URL = 'https://web.dramalive.cc/';
+const LIVE_CODE = '232425';
+const LOGO_BASE = 'https://logo.twoapistack.work/img/channels/';
+
+/* Ordre d'affichage des categories. */
+const LIVE_CATS = [
+  { id: 'all', label: 'Toutes' },
+  { id: 'Sport', label: 'Sport' },
+  { id: 'Maroc', label: 'Maroc' },
+  { id: 'MBC', label: 'MBC' },
+  { id: 'Rotana', label: 'Rotana' },
+  { id: 'OSN', label: 'OSN' },
+  { id: 'Films', label: 'Films' },
+  { id: 'Kids', label: 'Kids' },
+  { id: 'Actualites', label: 'Actualites' },
+  { id: 'Documentaires', label: 'Documentaires' },
+  { id: 'Religieux', label: 'Religieux' },
+];
+
+const LIVE_CHANNELS = [
+  { slug: 'live_tv_beinsport1', name: "Bein Sports 1", cat: 'Sport', ext: 'png' },
+  { slug: 'live_tv_beinsport2', name: "Bein Sports 2", cat: 'Sport', ext: 'png' },
+  { slug: 'live_tv_beinsport3', name: "Bein Sports 3", cat: 'Sport', ext: 'png' },
+  { slug: 'live_tv_beinsport4', name: "Bein Sports 4", cat: 'Sport', ext: 'png' },
+  { slug: 'live_tv_beinsport5', name: "Bein Sports 5", cat: 'Sport', ext: 'png' },
+  { slug: 'live_tv_beinsport6', name: "Bein Sports 6", cat: 'Sport', ext: 'png' },
+  { slug: 'live_tv_beinsport7', name: "Bein Sports 7", cat: 'Sport', ext: 'png' },
+  { slug: 'live_tv_beinsport8', name: "Bein Sports 8", cat: 'Sport', ext: 'png' },
+  { slug: 'live_tv_beinsport9', name: "Bein Sports 9", cat: 'Sport', ext: 'png' },
+  { slug: 'live_tv_beinsportnews', name: "Bein Sports News", cat: 'Sport', ext: 'png' },
+  { slug: 'live_tv_beinsportfr1', name: "Bein Sports FR 1", cat: 'Sport', ext: 'png' },
+  { slug: 'live_tv_beinsportfr2', name: "Bein Sports FR 2", cat: 'Sport', ext: 'png' },
+  { slug: 'live_tv_alkaas1', name: "Al Kass 1", cat: 'Sport', ext: 'png' },
+  { slug: 'live_tv_alkaas2', name: "Al Kass 2", cat: 'Sport', ext: 'png' },
+  { slug: 'live_tv_alkaas3', name: "Al Kass 3", cat: 'Sport', ext: 'png' },
+  { slug: 'live_tv_alkaas4', name: "Al Kass 4", cat: 'Sport', ext: 'png' },
+  { slug: 'live_tv_alkaas5', name: "Al Kass 5", cat: 'Sport', ext: 'png' },
+  { slug: 'live_tv_alkaas6', name: "Al Kass 6", cat: 'Sport', ext: 'png' },
+  { slug: 'live_tv_alkaas7', name: "Al Kass 7", cat: 'Sport', ext: 'png' },
+  { slug: 'live_tv_sport_STCTV', name: "STC TV", cat: 'Sport', ext: 'png' },
+  { slug: 'live_tv_omansport', name: "Oman Sport", cat: 'Sport', ext: 'png' },
+  { slug: 'live_tv_sportalfajer1', name: "Al Fajer 1", cat: 'Sport', ext: 'png' },
+  { slug: 'live_tv_sportalfajer2', name: "Al Fajer 2", cat: 'Sport', ext: 'png' },
+  { slug: 'live_tv_marrocow1', name: "Al Aoula", cat: 'Maroc', ext: 'png' },
+  { slug: 'live_tv_marrocow1laayounTv', name: "Laayoune TV", cat: 'Maroc', ext: 'png' },
+  { slug: 'live_tv_marrocow2', name: "2M", cat: 'Maroc', ext: 'png' },
+  { slug: 'live_tv_murmagharibyah1', name: "Al Maghribia", cat: 'Maroc', ext: 'png' },
+  { slug: 'live_tv_morrowcow4', name: "Arryadia 4", cat: 'Maroc', ext: 'png' },
+  { slug: 'live_tv_morrowcow5', name: "Arrabia 5", cat: 'Maroc', ext: 'png' },
+  { slug: 'live_tv_morrowcow6', name: "Assadissa 6", cat: 'Maroc', ext: 'png' },
+  { slug: 'live_tv_marrocow7', name: "Aflam 7", cat: 'Maroc', ext: 'png' },
+  { slug: 'live_tv_morrowcowsport', name: "Arryadia Sport", cat: 'Maroc', ext: 'png' },
+  { slug: 'live_tv_morrowcow24', name: "M24", cat: 'Maroc', ext: 'png' },
+  { slug: 'live_tv_murTamazight', name: "Tamazight", cat: 'Maroc', ext: 'png' },
+  { slug: 'live_tv_chada', name: "Chada TV", cat: 'Maroc', ext: 'png' },
+  { slug: 'live_tv_murtelemaroc', name: "Tele Maroc", cat: 'Maroc', ext: 'png' },
+  { slug: 'live_tv_murmediaf', name: "Medi1 TV Afrique", cat: 'Maroc', ext: 'png' },
+  { slug: 'live_tv_murmediar', name: "Medi1 TV Arabic", cat: 'Maroc', ext: 'png' },
+  { slug: 'live_tv_murmedi', name: "Medi1 TV Maghreb", cat: 'Maroc', ext: 'png' },
+  { slug: 'live_tv_mbc1', name: "MBC 1", cat: 'MBC', ext: 'png' },
+  { slug: 'live_tv_mbc2', name: "MBC 2", cat: 'MBC', ext: 'png' },
+  { slug: 'live_tv_mbc3', name: "MBC 3", cat: 'MBC', ext: 'png' },
+  { slug: 'live_tv_mbc4', name: "MBC 4", cat: 'MBC', ext: 'png' },
+  { slug: 'live_tv_mbc5', name: "MBC 5", cat: 'MBC', ext: 'png' },
+  { slug: 'live_tv_mbcaction', name: "MBC Action", cat: 'MBC', ext: 'png' },
+  { slug: 'live_tv_mbcbolyod', name: "MBC Bollywood", cat: 'MBC', ext: 'png' },
+  { slug: 'live_tv_mbcmax', name: "MBC Max", cat: 'MBC', ext: 'png' },
+  { slug: 'live_tv_mbcmasr2', name: "MBC Masr 2", cat: 'MBC', ext: 'png' },
+  { slug: 'live_tv_mbcmsr', name: "MBC Masr", cat: 'MBC', ext: 'png' },
+  { slug: 'live_tv_mbcdrama', name: "MBC Drama", cat: 'MBC', ext: 'png' },
+  { slug: 'live_tv_mbcdramaplus', name: "MBC Drama +", cat: 'MBC', ext: 'png' },
+  { slug: 'live_tv_mbciraq', name: "MBC Iraq", cat: 'MBC', ext: 'png' },
+  { slug: 'live_tv_mbcplusvariety', name: "MBC Variety", cat: 'MBC', ext: 'png' },
+  { slug: 'live_tv_rotanaaflam', name: "Rotana Aflam", cat: 'Rotana', ext: 'png' },
+  { slug: 'live_tv_rotanacinema', name: "Rotana Cinema", cat: 'Rotana', ext: 'png' },
+  { slug: 'live_tv_rotanacinema2', name: "Rotana Cinema 2", cat: 'Rotana', ext: 'png' },
+  { slug: 'live_tv_rotanacomedy', name: "Rotana Comedy", cat: 'Rotana', ext: 'png' },
+  { slug: 'live_tv_rotanaclassic', name: "Rotana Classic", cat: 'Rotana', ext: 'png' },
+  { slug: 'live_tv_osn_star_movies', name: "OSN Star Movies", cat: 'OSN', ext: 'jpg' },
+  { slug: 'live_tv_osnyahlaalola', name: "OSN Yahla Awal", cat: 'OSN', ext: 'png' },
+  { slug: 'live_tv_cartoonnetwork', name: "Cartoon Network", cat: 'Kids', ext: 'png' },
+  { slug: 'live_tv_shahidaction', name: "Shahid Action", cat: 'Films', ext: 'jpg' },
+  { slug: 'live_tv_qataraljajeera', name: "Al Jazeera", cat: 'Actualites', ext: 'png' },
+  { slug: 'live_tv_aljeria1', name: "Al Jazeera 1", cat: 'Actualites', ext: 'png' },
+  { slug: 'live_tv_nationaljeo', name: "National Geographic", cat: 'Documentaires', ext: 'png' },
+  { slug: 'live_tv_natgeo', name: "Nat Geo", cat: 'Documentaires', ext: 'jpg' },
+  { slug: 'live_tv_live_tv_natgeowild', name: "Nat Geo Wild", cat: 'Documentaires', ext: 'png' },
+  { slug: 'live_tv_almayadin', name: "Al Mayadin", cat: 'Actualites', ext: 'png' },
+  { slug: 'live_tv_aljaded', name: "Al Jadeed", cat: 'Actualites', ext: 'png' },
+  { slug: 'live_tv_islamqurankareem', name: "Quran Kareem", cat: 'Religieux', ext: 'png' },
+  { slug: 'live_tv_artaflam1', name: "ART Aflam", cat: 'Films', ext: 'png' },
+  { slug: 'live_tv_iraqtvfad', name: "Iraq TV", cat: 'Actualites', ext: 'png' },
+];
+
+/* Recherche : nom normalise (sans accents) + mots-cles. */
+function liveLogo(c) { return LOGO_BASE + c.slug + '.' + (c.ext || 'png'); }
+function liveUrl() { return LIVE_URL; }

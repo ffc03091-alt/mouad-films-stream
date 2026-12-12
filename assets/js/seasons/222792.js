@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[222792]=[{"season":1,"episodes":[{"n":1,"name":"Le paradis","runtime":53,"air":"2023-04-19"},{"n":2,"name":"Les autres","runtime":44,"air":"2023-04-19"},{"n":3,"name":"La guerre","runtime":51,"air":"2023-04-19"},{"n":4,"name":"Le bilan","runtime":47,"air":"2023-04-19"}]}];

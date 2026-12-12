@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[245782]=[{"season":1,"episodes":[{"n":1,"name":"Chasseurs et Chassés","runtime":48,"air":"2024-02-15"},{"n":2,"name":"Amour et Rivaux","runtime":49,"air":"2024-02-22"},{"n":3,"name":"Trouver une voix","runtime":48,"air":"2024-02-29"}]}];

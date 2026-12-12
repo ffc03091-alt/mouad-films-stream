@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[279283]=[{"season":1,"episodes":[{"n":1,"name":"L'impensable","runtime":41,"air":"2025-01-07"},{"n":2,"name":"Explorer toutes les pistes","runtime":35,"air":"2025-01-07"},{"n":3,"name":"Arbre généalogique","runtime":40,"air":"2025-01-07"},{"n":4,"name":"Quelqu'un de très seul","runtime":43,"air":"2025-01-07"}]}];

@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[236580]=[{"season":1,"episodes":[{"n":1,"name":"Le pacte","runtime":0,"air":"2023-10-06"},{"n":2,"name":"Le bain de sang","runtime":0,"air":"2023-10-06"},{"n":3,"name":"Danse avec le diable","runtime":0,"air":"2023-10-13"},{"n":4,"name":"Le narco Etat","runtime":0,"air":"2023-10-13"}]}];

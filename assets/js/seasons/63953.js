@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[63953]=[{"season":1,"episodes":[{"n":1,"name":"L'bêt'humaine","runtime":43,"air":"2014-09-18"},{"n":2,"name":"Au cœur du mal","runtime":43,"air":"2014-09-18"},{"n":3,"name":"L'diable in perchonne","runtime":43,"air":"2014-09-25"},{"n":4,"name":"… Allah Akbar !","runtime":43,"air":"2014-09-25"}]}];

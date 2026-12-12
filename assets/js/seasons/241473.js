@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[241473]=[{"season":1,"episodes":[{"n":1,"name":"Disparu","runtime":63,"air":"2024-03-07"},{"n":2,"name":"Paula","runtime":63,"air":"2024-03-07"},{"n":3,"name":"La boîte noire","runtime":70,"air":"2024-03-07"},{"n":4,"name":"Nouveau départ","runtime":56,"air":"2024-03-07"}]}];

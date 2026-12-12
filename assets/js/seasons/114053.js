@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[114053]=[{"season":1,"episodes":[{"n":1,"name":"Elfe","runtime":45,"air":"2020-12-01"},{"n":2,"name":"L'Étrange Noël de monsieur Jack","runtime":45,"air":"2020-12-01"}]}];

@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[287131]=[{"season":1,"episodes":[{"n":1,"name":"Un Accident ?","runtime":41,"air":"2025-03-27"},{"n":2,"name":"Une Passion meurtrière ?","runtime":41,"air":"2025-03-27"},{"n":3,"name":"La malédiction Cantat ?","runtime":42,"air":"2025-03-27"}]}];

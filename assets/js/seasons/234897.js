@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[234897]=[{"season":1,"episodes":[{"n":1,"name":"A Mark Presented","runtime":23,"air":"2023-09-13"},{"n":2,"name":"Doctrine and Discipline","runtime":19,"air":"2023-09-27"},{"n":3,"name":"On Her Blindness","runtime":26,"air":"2023-10-11"}]}];

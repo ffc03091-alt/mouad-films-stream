@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[122672]=[{"season":1,"episodes":[{"n":1,"name":"Bonjour depuis les caniveaux","runtime":58,"air":"2021-05-05"},{"n":2,"name":"Calibre 44","runtime":62,"air":"2021-05-05"},{"n":3,"name":"Ultimate Evil","runtime":58,"air":"2021-05-05"},{"n":4,"name":"La spirale infernale","runtime":62,"air":"2021-05-05"}]}];

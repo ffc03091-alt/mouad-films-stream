@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[156935]=[{"season":1,"episodes":[{"n":1,"name":"Ollie s'est perdu","runtime":41,"air":"2022-08-24"},{"n":2,"name":"La quête","runtime":51,"air":"2022-08-24"},{"n":3,"name":"Bali Hai","runtime":43,"air":"2022-08-24"},{"n":4,"name":"Le retour","runtime":47,"air":"2022-08-24"}]}];

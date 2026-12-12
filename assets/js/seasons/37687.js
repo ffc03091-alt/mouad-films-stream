@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[37687]=[{"season":1,"episodes":[{"n":1,"name":"Une île prodigieuse","runtime":60,"air":"2011-02-09"},{"n":2,"name":"Des paradis perdus","runtime":60,"air":"2011-02-16"},{"n":3,"name":"Terre de chaleur et de poussière","runtime":60,"air":"2011-02-23"}]}];

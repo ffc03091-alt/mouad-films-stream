@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[107671]=[{"season":1,"episodes":[{"n":1,"name":"Tootsie Tomanetz","runtime":42,"air":"2020-09-02"},{"n":2,"name":"Lennox Hastie","runtime":47,"air":"2020-09-02"},{"n":3,"name":"Rodney Scott","runtime":45,"air":"2020-09-02"},{"n":4,"name":"Rosalia Chay Chuc","runtime":43,"air":"2020-09-02"}]}];

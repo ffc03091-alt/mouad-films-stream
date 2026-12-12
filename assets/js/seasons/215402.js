@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[215402]=[{"season":1,"episodes":[{"n":1,"name":"Cain","runtime":26,"air":"2023-09-13"},{"n":2,"name":"Moopy","runtime":26,"air":"2023-09-13"},{"n":3,"name":"Astronaute","runtime":19,"air":"2023-09-13"},{"n":4,"name":"Romi","runtime":30,"air":"2023-09-13"}]}];

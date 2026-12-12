@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[313298]=[{"season":1,"episodes":[{"n":1,"name":"L'ascension","runtime":48,"air":"2026-03-06"},{"n":2,"name":"La conquête","runtime":49,"air":"2026-03-06"},{"n":3,"name":"L'empire","runtime":44,"air":"2026-03-06"},{"n":4,"name":"La chute","runtime":45,"air":"2026-03-06"}]}];

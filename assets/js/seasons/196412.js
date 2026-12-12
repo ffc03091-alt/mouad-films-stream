@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[196412]=[{"season":1,"episodes":[{"n":1,"name":"Une idée de génie","runtime":47,"air":"2022-04-17"},{"n":2,"name":"La fin justifie les moyens","runtime":47,"air":"2022-04-18"},{"n":3,"name":"Le début de la fin","runtime":47,"air":"2022-04-19"},{"n":4,"name":"La délivrance","runtime":47,"air":"2022-04-20"}]}];

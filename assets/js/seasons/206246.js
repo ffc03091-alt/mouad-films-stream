@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[206246]=[{"season":1,"episodes":[{"n":1,"name":"Historique d'un chaos","runtime":45,"air":"2022-08-03"},{"n":2,"name":"Des étincelles, une allumette et boum !","runtime":46,"air":"2022-08-03"},{"n":3,"name":"Les années 90, les émeutes","runtime":52,"air":"2022-08-03"}]}];

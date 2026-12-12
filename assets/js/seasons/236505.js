@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[236505]=[{"season":1,"episodes":[{"n":1,"name":"La Couronne d'épines","runtime":45,"air":"2023-11-01"},{"n":2,"name":"Le Saint Graal","runtime":38,"air":"2023-11-01"},{"n":3,"name":"La Sainte Croix du Brésil","runtime":42,"air":"2023-11-01"},{"n":4,"name":"Les saints d'à côté","runtime":39,"air":"2023-11-01"}]}];

@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[110911]=[{"season":1,"episodes":[{"n":1,"name":"Les sorcières font tout exploser !","runtime":20,"air":"2020-10-02"},{"n":2,"name":"La cape Pipers - Elle me rend spécial","runtime":22,"air":"2020-10-02"},{"n":3,"name":"Si un lion pouvait parler, nous ne pourrions pas comprendre","runtime":21,"air":"2020-10-02"}]}];

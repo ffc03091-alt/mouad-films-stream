@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[244616]=[{"season":1,"episodes":[{"n":1,"name":"Fin","runtime":49,"air":"2024-02-28"},{"n":2,"name":"La trappe","runtime":56,"air":"2024-02-28"},{"n":3,"name":"Les règles du jeu","runtime":52,"air":"2024-02-28"},{"n":4,"name":"Le monstre","runtime":67,"air":"2024-02-28"}]}];

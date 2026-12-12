@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[157002]=[{"season":1,"episodes":[{"n":1,"name":"JuneBug","runtime":61,"air":"2022-04-21"},{"n":2,"name":"Buck","runtime":59,"air":"2022-04-21"},{"n":3,"name":"Earvin","runtime":56,"air":"2022-04-21"},{"n":4,"name":"Magic","runtime":60,"air":"2022-04-21"}]}];

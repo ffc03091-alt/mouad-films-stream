@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[304530]=[{"season":1,"episodes":[{"n":1,"name":"Apocalypse t'oh","runtime":5,"air":"2025-11-01"},{"n":2,"name":"Tempête de donuts géants","runtime":3,"air":"2025-11-10"},{"n":3,"name":"Mes clones, ma faim et moi","runtime":2,"air":"2025-11-18"},{"n":4,"name":"L'incroyable Homer","runtime":2,"air":"2025-11-24"}]}];

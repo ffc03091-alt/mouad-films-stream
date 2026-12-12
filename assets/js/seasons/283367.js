@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[283367]=[{"season":1,"episodes":[{"n":1,"name":"Un nouveau type d'ennemi","runtime":59,"air":"2025-05-14"},{"n":2,"name":"Tous les coups sont permis","runtime":44,"air":"2025-05-14"},{"n":3,"name":"Opération Trident de Neptune","runtime":81,"air":"2025-05-14"}]}];

@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[294611]=[{"season":1,"episodes":[{"n":1,"name":"Fear City","runtime":54,"air":"2025-07-30"},{"n":2,"name":"À l'affût","runtime":58,"air":"2025-07-30"},{"n":3,"name":"Personne n'est en sécurité","runtime":60,"air":"2025-07-30"}]}];

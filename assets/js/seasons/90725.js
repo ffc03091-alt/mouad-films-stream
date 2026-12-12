@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[90725]=[{"season":1,"episodes":[{"n":1,"name":"Analyse vidéo criminalistique","runtime":41,"air":"2019-06-28"},{"n":2,"name":"Traces de sang","runtime":28,"air":"2019-06-28"},{"n":3,"name":"Chiens de cadavres","runtime":37,"air":"2019-06-28"},{"n":4,"name":"ADN de contact","runtime":37,"air":"2019-06-28"}]}];

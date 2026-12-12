@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[280511]=[{"season":1,"episodes":[{"n":1,"name":"Épisode 1","runtime":57,"air":"2026-06-04"},{"n":2,"name":"Épisode 2","runtime":49,"air":"2026-06-04"},{"n":3,"name":"Épisode 3","runtime":47,"air":"2026-06-04"}]}];

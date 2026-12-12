@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[289486]=[{"season":1,"episodes":[{"n":1,"name":"Antidouleur","runtime":43,"air":"2025-05-26"},{"n":2,"name":"Une gélule amère","runtime":39,"air":"2025-05-26"},{"n":3,"name":"Scellé pour votre protection","runtime":37,"air":"2025-05-26"}]}];

@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[242977]=[{"season":1,"episodes":[{"n":1,"name":"Crier au loup","runtime":51,"air":"2024-12-12"},{"n":2,"name":"Décollage","runtime":49,"air":"2024-12-12"},{"n":3,"name":"Gagner Tenerife","runtime":44,"air":"2024-12-12"},{"n":4,"name":"Un lieu sûr","runtime":40,"air":"2024-12-12"}]}];

@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[83961]=[{"season":1,"episodes":[{"n":1,"name":"La vengeance","runtime":45,"air":"2018-11-07"},{"n":2,"name":"Retour vers l'enfer","runtime":45,"air":"2018-11-08"}]}];

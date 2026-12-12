@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[94647]=[{"season":1,"episodes":[{"n":1,"name":"Couper, coller, modifier","runtime":70,"air":"2019-10-18"},{"n":2,"name":"Premiers essais","runtime":63,"air":"2019-10-18"},{"n":3,"name":"La transformation d'une espèce","runtime":62,"air":"2019-10-18"},{"n":4,"name":"La prochaine génération","runtime":68,"air":"2019-10-18"}]}];

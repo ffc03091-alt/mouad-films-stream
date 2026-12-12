@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[232215]=[{"season":1,"episodes":[{"n":1,"name":"Le club","runtime":11,"air":"2023-08-11"},{"n":2,"name":"Championnats Régionaux","runtime":11,"air":"2023-08-16"},{"n":3,"name":"Championnats Internationaux","runtime":12,"air":"2023-08-23"},{"n":4,"name":"Championnats du Monde","runtime":13,"air":"2023-08-30"}]}];

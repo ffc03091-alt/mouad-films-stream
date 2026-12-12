@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[64364]=[{"season":1,"episodes":[{"n":1,"name":"Le Possédé","runtime":53,"air":"2015-11-03"},{"n":2,"name":"L'Homme rouge","runtime":53,"air":"2015-11-03"},{"n":3,"name":"Le Maître du monde","runtime":53,"air":"2015-11-03"}]}];

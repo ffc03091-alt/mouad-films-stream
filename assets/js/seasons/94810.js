@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[94810]=[{"season":1,"episodes":[{"n":1,"name":"BMO","runtime":45,"air":"2020-06-25"},{"n":2,"name":"Obsidien","runtime":45,"air":"2020-11-19"},{"n":3,"name":"Les Retrouvailles","runtime":46,"air":"2021-05-20"},{"n":4,"name":"Sorcellerie-Ville","runtime":50,"air":"2021-09-02"}]}];

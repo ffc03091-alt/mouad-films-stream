@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[197248]=[{"season":1,"episodes":[{"n":1,"name":"Tout le monde aime John Wayne Gacy","runtime":65,"air":"2022-04-20"},{"n":2,"name":"Un secret bien gardé","runtime":60,"air":"2022-04-20"},{"n":3,"name":"Sain d'esprit ou presque","runtime":60,"air":"2022-04-20"}]}];

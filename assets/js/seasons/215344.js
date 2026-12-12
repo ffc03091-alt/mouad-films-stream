@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[215344]=[{"season":1,"episodes":[{"n":1,"name":"Guépard","runtime":45,"air":"2022-12-11"},{"n":2,"name":"Lion","runtime":44,"air":"2022-12-18"},{"n":3,"name":"Puma","runtime":45,"air":"2022-12-25"},{"n":4,"name":"Ours polaire","runtime":45,"air":"2023-01-01"},{"n":5,"name":"Lycaon","runtime":44,"air":"2023-01-08"}]}];

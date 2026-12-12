@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[248470]=[{"season":1,"episodes":[{"n":1,"name":"Une mort mystérieuse","runtime":34,"air":"2024-04-03"},{"n":2,"name":"Un tueur en série à Berlin","runtime":37,"air":"2024-04-03"},{"n":3,"name":"La soif de meurtre","runtime":35,"air":"2024-04-03"}]}];

@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[132105]=[{"season":1,"episodes":[{"n":1,"name":"Le violeur du campus","runtime":59,"air":"2021-09-22"},{"n":2,"name":"Tous ces monstres en moi","runtime":59,"air":"2021-09-22"},{"n":3,"name":"L'âge d'or","runtime":61,"air":"2021-09-22"},{"n":4,"name":"L'évasion","runtime":64,"air":"2021-09-22"}]}];

@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[56304]=[{"season":1,"episodes":[{"n":1,"name":"Une nouvelle ère","runtime":120,"air":"2012-10-16"},{"n":2,"name":"La fièvre de l'or noir","runtime":120,"air":"2012-10-23"},{"n":3,"name":"Les meilleurs ennemis","runtime":120,"air":"2012-10-30"},{"n":4,"name":"Du sang sur les mains","runtime":120,"air":"2012-11-11"}]}];

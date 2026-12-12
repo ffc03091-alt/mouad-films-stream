@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[116989]=[{"season":1,"episodes":[{"n":1,"name":"Disparition à Los Angeles","runtime":54,"air":"2021-02-10"},{"n":2,"name":"Les sombres secrets du Cecil","runtime":54,"air":"2021-02-10"},{"n":3,"name":"Une spirale infernale","runtime":54,"air":"2021-02-10"},{"n":4,"name":"La dure réalité","runtime":54,"air":"2021-02-10"}]}];

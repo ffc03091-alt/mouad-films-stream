@@ -1,0 +1,1 @@
+window.MF_SEASONS=window.MF_SEASONS||{};MF_SEASONS[247441]=[{"season":1,"episodes":[{"n":1,"name":"Le prophète","runtime":82,"air":"2024-03-27"},{"n":2,"name":"Les plaies","runtime":87,"air":"2024-03-27"},{"n":3,"name":"La Terre promise","runtime":89,"air":"2024-03-27"}]}];
