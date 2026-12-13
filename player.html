@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#080808" />
+  <title>Lecteur - Mouad Films</title>
+  <!-- Meme protection que le site : l'hebergeur ne peut pas ouvrir de pop-up. -->
+  <meta http-equiv="Permissions-Policy" content="popup=(), top-navigation=(), payment=()" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <style>
+    html, body { margin: 0; height: 100%; background: #080808; overflow: hidden; }
+    #solo { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+    #note { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+      flex-direction: column; gap: 14px; color: #f5f5f5; font-family: system-ui, sans-serif;
+      text-align: center; padding: 24px; }
+    #note b { font-size: 20px; }
+    #note span { color: #9aa0a6; font-size: 14px; }
+    #note a { color: #e50914; text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <iframe id="solo" title="Lecteur" src="about:blank"
+    allow="autoplay; fullscreen; encrypted-media; picture-in-picture; clipboard-write"
+    allowfullscreen referrerpolicy="origin"></iframe>
+
+  <div id="note" hidden>
+    <b>Ce lien ne peut pas etre lu ici.</b>
+    <span>Retourne sur Mouad Films pour choisir un autre serveur.</span>
+    <a href="javascript:history.back()">Retour</a>
+  </div>
+
+  <script>
+  /* Lecteur plein ecran pour le bouton "Nouvel onglet".
+     On garde exactement la meme protection que watch.html : iframe sans
+     autorisation de pop-up, de navigation haute ni de paiement. En plus,
+     ici, il n'y a aucun autre contenu : si l'hebergeur injecte une page
+     publicitaire, elle s'affiche seule dans une page vide, pas dans le site. */
+  (function () {
+    var frame = document.getElementById("solo");
+    var note = document.getElementById("note");
+
+    /* Listes noires : si l'hebergeur redirigeait malgre tout la page vers une
+       regie publicitaire, on coupe court et on revient sur Mouad Films. */
+    var AD_HOSTS = [
+      "doubleclick", "googlesyndication", "googleadservices", "adservice",
+      "popads", "popcash", "propellerads", "onclickads", "adsterra",
+      "exoclick", "juicyads", "trafficjunky", "hilltopads", "clickadu",
+      "admaven", "a-ads", "mgid", "taboola", "outbrain", "revcontent",
+      "zedo", "yandex", "bet365", "1xbet", "melbet", "mostbet"
+    ];
+
+    function load(url) {
+      if (!url) { note.hidden = false; return; }
+      try {
+        var u = new URL(url);
+        if (u.protocol !== "https:" && u.protocol !== "http:") throw 0;
+        var h = u.hostname.toLowerCase();
+        for (var i = 0; i < AD_HOSTS.length; i++) {
+          if (h.indexOf(AD_HOSTS[i]) !== -1) { note.hidden = false; return; }
+        }
+        frame.src = u.href;
+        document.title = "Lecteur - " + h;
+      } catch (e) { note.hidden = false; }
+    }
+
+    /* Neutralise les ouvertures de fenetres lancees par la page. */
+    try { window.open = function () { return null; }; } catch (e) {}
+
+    var q = new URLSearchParams(location.search).get("url");
+    load(q ? decodeURIComponent(q) : "");
+  })();
+  </script>
+</body>
+</html>

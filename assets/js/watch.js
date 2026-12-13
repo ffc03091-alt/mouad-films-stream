@@ -60,10 +60,13 @@ function getEpisodes() {
 
   // Toute tentative venue de notre page (pas du bouton) est ignoree.
   let allowOnce = false;
+  /* Le bouton "Nouvel onglet" n'ouvre JAMAIS l'hebergeur directement : il
+     ouvre player.html, une page du site qui rejoue la video dans un iframe
+     aux memes restrictions que watch.html. L'onglet garde donc l'anti-pub. */
   window.mfOpenTab = function (url) {
     if (!nativeOpen) return;
     allowOnce = true;
-    nativeOpen(url, '_blank', 'noopener');
+    nativeOpen('player.html?url=' + encodeURIComponent(url), '_blank', 'noopener,noreferrer');
     allowOnce = false;
   };
 
