@@ -101,10 +101,15 @@ function play(opts) {
 
 /* Remplace l'iframe. On ne met PAS de sandbox : plusieurs hebergeurs (VidRock)
    refusent de lire la video dans un iframe sandboxe ("Sandbox Not Allowed").
-   La protection anti-pub se fait donc a trois niveaux :
+
+   Le blocage des publicites se fait avec la politique de permissions de
+   l'iframe (attribut allow) : on n'accorde QUE ce qui sert a lire une video.
+   'popup', 'top-navigation' et 'payment' ne sont donc pas delegues, ce qui
+   empeche l'hebergeur d'ouvrir des fenetres publicitaires ou de rediriger
+   notre page, tout en le laissant fonctionner normalement. En plus :
    1. referrerpolicy=origin  -> pas de fuite d'URL vers les regies
    2. window.open neutralise + liens _blank bloques dans notre propre page
-   3. le serveur qui n'ouvre aucune pub (VidFast) est propose par defaut */
+   3. le premier clic est consomme par le bouclier anti-pop-up */
 function mountFrame(url) {
   const host = $('#playerFrame');
   if (!host) return;
@@ -113,11 +118,10 @@ function mountFrame(url) {
   const f = document.createElement('iframe');
   f.id = 'player';
   f.title = 'Lecteur';
+  /* Volontairement restreint : ni popup, ni top-navigation, ni payment. */
   f.setAttribute('allow', 'autoplay; fullscreen; encrypted-media; picture-in-picture; clipboard-write');
   f.setAttribute('allowfullscreen', '');
   f.setAttribute('referrerpolicy', 'origin');
-  // Pas de allow-popups ni allow-top-navigation : les hebergeurs ne peuvent plus
-  // ouvrir de fenetres publicitaires ni rediriger notre page.
   f.addEventListener('load', function () {
     const o = $('#overlay');
     if (o) o.classList.remove('show');
