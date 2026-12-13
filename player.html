@@ -20,12 +20,12 @@
   </style>
 </head>
 <body>
-  <!-- Pas de sandbox (plusieurs hebergeurs refusent : "Sandbox Not Allowed")
-       et surtout aucune autorisation de pop-up : ni "popup", ni "top-navigation",
-       ni "payment". Les fenetres publicitaires lancees par l'hebergeur sont
-       donc bloquees, comme dans un navigateur equipe d'un bloqueur de pubs. -->
+  <!-- Anti-pub : "popup=()" retire au lecteur le droit d'ouvrir une fenetre.
+       Sans cette interdiction explicite, un clic sur play, plein ecran ou
+       sous-titres ouvrait une page publicitaire. Pas de sandbox : les
+       hebergeurs refusent de diffuser quand l'iframe en a un. -->
   <iframe id="solo" title="Lecteur" src="about:blank"
-    allow="autoplay; fullscreen; encrypted-media"
+    allow="autoplay; fullscreen; encrypted-media; popup=()"
     allowfullscreen referrerpolicy="origin"></iframe>
 
   <div id="note" hidden>
