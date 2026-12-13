@@ -121,7 +121,10 @@ function mountFrame(url) {
   const f = document.createElement('iframe');
   f.id = 'player';
   f.title = 'Lecteur';
-  /* Volontairement restreint : ni popup, ni top-navigation, ni payment. */
+  /* Volontairement restreint : ni popup, ni top-navigation, ni payment.
+     Pas de sandbox ici : VidRock refuse de diffuser dans watch.html des qu'il
+     y en a un ("Sandbox Not Allowed"). Le sandbox complet est applique dans
+     player.html, la page ouverte par le bouton "Nouvel onglet". */
   f.setAttribute('allow', 'autoplay; fullscreen; encrypted-media; picture-in-picture; clipboard-write');
   f.setAttribute('allowfullscreen', '');
   f.setAttribute('referrerpolicy', 'origin');
